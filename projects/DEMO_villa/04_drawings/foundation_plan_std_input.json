@@ -1,0 +1,117 @@
+{
+  "_draft": "DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.",
+  "project": {
+    "name": "DEMO_villa — Demo A - 2-storey RC villa ~10 m x 12 m",
+    "title": "FOUNDATION PLAN (CAD STANDARD DEMO)",
+    "drawing_no": "DEMO-S-101",
+    "revision": "P0",
+    "drawn_by": "Toolkit (cad_standards)",
+    "sheet": "A3",
+    "scale": 100
+  },
+  "grid": {
+    "x_mm": [
+      0.0,
+      4000.0,
+      8000.0,
+      12000.0
+    ],
+    "y_mm": [
+      0.0,
+      5000.0,
+      10000.0
+    ],
+    "x_labels": [
+      "1",
+      "2",
+      "3",
+      "4"
+    ],
+    "y_labels": [
+      "A",
+      "B",
+      "C"
+    ]
+  },
+  "footing_types": {
+    "F1": {
+      "L_mm": 1850.0,
+      "B_mm": 1850.0,
+      "h_mm": 500.0,
+      "reinf": "H16@200 B.W."
+    }
+  },
+  "footings": [
+    {
+      "mark": "F1",
+      "at": "A1"
+    },
+    {
+      "mark": "F1",
+      "at": "A2"
+    },
+    {
+      "mark": "F1",
+      "at": "A3"
+    },
+    {
+      "mark": "F1",
+      "at": "A4"
+    },
+    {
+      "mark": "F1",
+      "at": "B1"
+    },
+    {
+      "mark": "F1",
+      "at": "B2"
+    },
+    {
+      "mark": "F1",
+      "at": "B3"
+    },
+    {
+      "mark": "F1",
+      "at": "B4"
+    },
+    {
+      "mark": "F1",
+      "at": "C1"
+    },
+    {
+      "mark": "F1",
+      "at": "C2"
+    },
+    {
+      "mark": "F1",
+      "at": "C3"
+    },
+    {
+      "mark": "F1",
+      "at": "C4"
+    }
+  ],
+  "column_mm": [
+    300.0,
+    300.0
+  ],
+  "grade_beam_width_mm": 250.0,
+  "source": {
+    "legacy_dxf": "projects/DEMO_villa/04_drawings/foundation_plan.dxf",
+    "calc": "projects/DEMO_villa/03_calcs/footing_pad.json"
+  },
+  "notes": [
+    "ALL DIMENSIONS IN mm. DO NOT SCALE.",
+    "F1: pad footing, bottom mesh B.W. = both ways. Cover 75 mm (cast against earth).",
+    "Grade/tie beams shown from the legacy plan; size to be designed."
+  ],
+  "assumptions": [
+    "Grid, footing positions/sizes and column size read from legacy foundation_plan.dxf and footing_pad.json (no new design).",
+    "Allowable bearing 150 kPa: PLACEHOLDER — demo only, not site data.",
+    "f'c 28 MPa, fy 420 MPa; soil over footing 0.5 m: PLACEHOLDER — demo only, not site data.",
+    "Reinforcement text derived: As,req 900 mm2/m with H16 gives spacing 223 mm, rounded down to 200 mm (As,prov 1005 mm2/m); equals BBS F01 in 06_boq/bbs_input.json. Designer to confirm.",
+    "Engine verdicts: footing_pad PASS, footing_stability PASS; not independently checked yet.",
+    "Pool, slab-on-grade and grade-beam sizes are outside this sheet.",
+    "Grids and sizes are demo trial sizes, not architectural data (PLACEHOLDER — demo only, not site data)."
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "elements": [
+    {
+      "id": "S1",
+      "kind": "slab",
+      "L_m": 5,
+      "B_m": 4,
+      "H_m": 0.2,
+      "rebar_kg_per_m3": 100
+    },
+    {
+      "id": "W1",
+      "kind": "blockwork",
+      "L_m": 10,
+      "H_m": 3,
+      "openings_m2": 2
+    },
+    {
+      "id": "E1",
+      "kind": "excavation",
+      "L_m": 2,
+      "B_m": 2,
+      "D_m": 1,
+      "bulking": 0.25
+    }
+  ]
+}

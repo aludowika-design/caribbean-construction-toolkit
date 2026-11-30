@@ -1,0 +1,12 @@
+{
+  "family": "EC",
+  "H_m": 3.0,
+  "phi_deg": null,
+  "gamma_soil_kN_per_m3": null,
+  "q_allow_kPa": null,
+  "B_m": 2.2,
+  "toe_m": 0.6,
+  "t_base_m": 0.4,
+  "t_stem_m": 0.3,
+  "q_surcharge_kPa": 10
+}

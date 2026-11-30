@@ -1,0 +1,8 @@
+system_a,system_b,min_clearance_mm,note
+structure,duct,50,placeholder - confirm
+structure,pipe,25,placeholder - confirm
+duct,pipe,50,placeholder - confirm
+duct,cable_tray,100,placeholder - confirm
+pipe,cable_tray,150,water above electrical: placeholder - confirm
+sprinkler,duct,75,placeholder - confirm
+pipe,pipe,25,placeholder - confirm

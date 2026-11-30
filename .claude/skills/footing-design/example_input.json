@@ -1,0 +1,13 @@
+{
+  "family": "EC",
+  "N_G_kN": 600,
+  "N_Q_kN": 250,
+  "q_allow_kPa": null,
+  "cx_mm": 400,
+  "cy_mm": 400,
+  "h_mm": 600,
+  "cover_mm": 50,
+  "bar_mm": 16,
+  "fck_MPa": 30,
+  "fy_MPa": 500
+}

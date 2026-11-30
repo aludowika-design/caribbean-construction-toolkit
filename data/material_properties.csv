@@ -1,0 +1,5 @@
+family,material,grade,property,value,unit,note
+EC,concrete,C30/37,fck,30,MPa,characteristic cylinder strength
+EC,steel_rebar,B500B,fyk,500,MPa,
+US,concrete,4000psi,fc,27.6,MPa,f'c 4000 psi
+US,steel_rebar,Gr60,fy,414,MPa,60 ksi

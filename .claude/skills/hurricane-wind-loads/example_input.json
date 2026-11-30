@@ -1,0 +1,4 @@
+{"family": "US", "V_m_per_s": null, "z_m": 9.0, "exposure": "C", "Kzt": 1.0, "Kd": 0.85,
+ "surfaces": [{"name": "Roof corner", "GCp": -2.8}, {"name": "Wall zone 5", "GCp": -1.4}],
+ "GCpi": 0.18,
+ "_note": "V_m_per_s is site data: fill from ASCE 7 / local authority; never assume"}

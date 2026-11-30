@@ -1,0 +1,19 @@
+{
+  "activities": [
+    {
+      "id": "A",
+      "name": "Site prep",
+      "wbs": "1.1",
+      "duration_d": 3
+    },
+    {
+      "id": "B",
+      "name": "Footings",
+      "wbs": "1.2",
+      "duration_d": 4,
+      "predecessors": [
+        "A"
+      ]
+    }
+  ]
+}

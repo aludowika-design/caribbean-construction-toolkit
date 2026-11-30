@@ -1,0 +1,40 @@
+# DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+# DEMO PROJECT. Every site value below is a PLACEHOLDER — demo only, not site data.
+name: DEMO_villa
+description: Demo A - 2-storey RC villa ~10 m x 12 m with 4 m x 8 m x 1.5 m pool (Toolkit end-to-end demo)
+source_folder: null
+source_access: none (demo project, no source drawings)
+outputs_folder: projects/DEMO_villa
+created_on: '2026-11-24'
+status: DRAFT demo
+placeholder_label: "PLACEHOLDER — demo only, not site data"
+
+island_country: "Example Island (demo) — PLACEHOLDER — demo only, not site data"
+code_family: US            # ACI 318 / ASCE 7 (never mixed with EC)
+codes: [ACI 318, ASCE 7]   # editions to be confirmed; all clauses "clause to be verified"
+building_type: 2-storey residential villa, RC frame with block infill, RC roof slab, slab-on-grade, pool
+
+basic_wind_speed:
+  V_m_per_s: 60            # PLACEHOLDER — demo only, not site data (~134 mph)
+  risk_category: II        # PLACEHOLDER — demo only, not site data
+  exposure: C              # PLACEHOLDER — demo only, not site data
+  note: "PLACEHOLDER — demo only, not site data"
+seismic_data:
+  Ss_g: 0.30               # PLACEHOLDER — demo only, not site data
+  S1_g: 0.10               # PLACEHOLDER — demo only, not site data
+  site_class: D            # PLACEHOLDER — demo only, not site data
+  SDS_g: null              # REQUIRED INPUT: needs Fa/Fv for site class D (engine has no Ss->SDS conversion)
+  SD1_g: null              # REQUIRED INPUT
+  note: "PLACEHOLDER — demo only, not site data"
+soil_data:
+  q_allow_kPa: 150         # PLACEHOLDER — demo only, not site data
+  groundwater_depth_below_grade_m: 1.0   # PLACEHOLDER — demo only, not site data
+  note: "PLACEHOLDER — demo only, not site data. No geotechnical report."
+exposure_class:
+  environment: marine      # PLACEHOLDER — demo only, not site data
+  aci_exposure: C2         # PLACEHOLDER — demo only, not site data
+  cover_mm: 50             # PLACEHOLDER — demo only, not site data (75 mm cast against earth)
+materials:
+  fc_MPa: 28               # f'c
+  fy_MPa: 420              # Grade 420
+software: [Toolkit engine (Python), PyNite, ezdxf, Excel]

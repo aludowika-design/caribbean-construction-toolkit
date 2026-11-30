@@ -1,0 +1,1 @@
+{"family":"EC","H_wall_m":1.8,"t_wall_mm":250,"t_floor_mm":250,"pool_length_m":10,"pool_width_m":5,"fc_MPa":35,"fy_MPa":500,"bar_dia_mm":12,"bar_spacing_mm":150,"exposure":"XS1","soil_unit_weight_kN_per_m3":18,"soil_Ka":0.33,"groundwater_depth_below_ground_m":0.5}

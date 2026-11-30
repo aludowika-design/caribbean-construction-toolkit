@@ -1,0 +1,22 @@
+{"_note": "DRAFT — must be reviewed and sealed by a licensed professional engineer before construction. Durations (working days) are PLACEHOLDER demo values chosen by the planner, not a contractor programme; site data PLACEHOLDER — demo only, not site data.",
+ "activities": [
+  {"id": "A", "wbs": "1.1", "name": "Mobilisation, site set-up, setting out", "duration_d": 5},
+  {"id": "B", "wbs": "2.1", "name": "Excavate pads (+ dewatering, GW 1.0 m placeholder)", "duration_d": 5, "predecessors": ["A"]},
+  {"id": "C", "wbs": "2.2", "name": "Blinding, pad footings F1 x12, column stubs", "duration_d": 10, "predecessors": ["B"]},
+  {"id": "D", "wbs": "2.3", "name": "Tie/grade beams, backfill, slab-on-grade", "duration_d": 10, "predecessors": ["C"]},
+  {"id": "E", "wbs": "3.1", "name": "GF columns", "duration_d": 6, "predecessors": ["D"]},
+  {"id": "F", "wbs": "3.2", "name": "L1 beams + slab (form, rebar, pour)", "duration_d": 12, "predecessors": ["E"]},
+  {"id": "G", "wbs": "3.3", "name": "FF columns", "duration_d": 6, "predecessors": ["F"]},
+  {"id": "H", "wbs": "3.4", "name": "Roof beams + roof slab", "duration_d": 12, "predecessors": ["G"]},
+  {"id": "I", "wbs": "3.5", "name": "Strike props, roof waterproofing", "duration_d": 8, "predecessors": ["H"]},
+  {"id": "J", "wbs": "4.1", "name": "Blockwork infill GF", "duration_d": 10, "predecessors": ["F"]},
+  {"id": "K", "wbs": "4.2", "name": "Blockwork infill FF", "duration_d": 10, "predecessors": ["H", "J"]},
+  {"id": "L", "wbs": "5.1", "name": "Pool excavation (+ dewatering)", "duration_d": 4, "predecessors": ["D"]},
+  {"id": "M", "wbs": "5.2", "name": "Pool shell: floor + walls", "duration_d": 10, "predecessors": ["L"]},
+  {"id": "N", "wbs": "5.3", "name": "Pool waterproofing, test fill, backfill", "duration_d": 8, "predecessors": ["M"]},
+  {"id": "O", "wbs": "6.1", "name": "MEP rough-in", "duration_d": 15, "predecessors": ["K"]},
+  {"id": "P", "wbs": "6.2", "name": "Plaster, screeds", "duration_d": 15, "predecessors": ["O", "I"]},
+  {"id": "Q", "wbs": "6.3", "name": "Windows, doors, finishes, MEP fit-off", "duration_d": 25, "predecessors": ["P"]},
+  {"id": "R", "wbs": "7.1", "name": "Pool finishes + equipment, external works", "duration_d": 10, "predecessors": ["N", "Q"]},
+  {"id": "S", "wbs": "8.1", "name": "Snagging, handover", "duration_d": 5, "predecessors": ["R"]}
+ ]}

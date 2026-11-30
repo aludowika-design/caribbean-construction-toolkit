@@ -1,0 +1,11 @@
+{
+  "family": "US",
+  "SDS": null,
+  "SD1": null,
+  "R": 3.0,
+  "Ie": 1.0,
+  "hn_m": 6.4,
+  "W_kN": null,
+  "TL_s": null,
+  "_note": "Ss = 0.30 g, S1 = 0.10 g, site class D (PLACEHOLDER \u2014 demo only, not site data). The engine needs SDS/SD1 and has no Ss/S1 -> SDS/SD1 conversion (site coefficients Fa/Fv); left REQUIRED. R = 3 (ordinary RC moment frame, clause to be verified). W_kN, TL_s required."
+}

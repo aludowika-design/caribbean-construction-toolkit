@@ -1,0 +1,25 @@
+{
+  "id": "rc_column_C1_maxN",
+  "family": "US",
+  "b_mm": 300.0,
+  "h_mm": 300.0,
+  "fc_MPa": 28.0,
+  "fy_MPa": 420.0,
+  "N_Ed_kN": 445.39,
+  "M_Ed_kNm": 10.69,
+  "bar_dia_mm": 16,
+  "n_bars_per_face": 3,
+  "exposure": "weather_bar_le_16",
+  "cover_mm": 50.0,
+  "link_dia_mm": 10,
+  "l0_m": 3.24,
+  "braced": false,
+  "_source": "CB1 / 1.2D+1.6L+0.5Lr from frame_analysis.json; l0 = k lu = 1.2 x 2.7 m (k PLACEHOLDER, sway frame). M_Ed = max(frame Mz 0.0 kNm, ACI min Pu(15+0.03h) = 10.69 kNm). Cover 50.0 mm = PLACEHOLDER \u2014 demo only, not site data.",
+  "durability_exposure": [
+    "C2"
+  ],
+  "assumptions": [
+    "Re-run 2026-11-24 of inputs/column_maxN.json after engine fixes; inputs unchanged except below.",
+    "ACI durability exposure C2 (marine) = PLACEHOLDER \u2014 demo only, not site data; cover condition stays 'weather_bar_le_16' with 50 mm cover override (PLACEHOLDER)."
+  ]
+}

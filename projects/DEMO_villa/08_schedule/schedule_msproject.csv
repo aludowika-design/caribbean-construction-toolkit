@@ -1,0 +1,20 @@
+ID,Name,WBS,Duration,Predecessors,Notes
+1,"Mobilisation, site set-up, setting out",1.1,5 days,,DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+2,"Excavate pads (+ dewatering, GW 1.0 m placeholder)",2.1,5 days,1,DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+3,"Blinding, pad footings F1 x12, column stubs",2.2,10 days,2,DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+4,"Tie/grade beams, backfill, slab-on-grade",2.3,10 days,3,DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+5,GF columns,3.1,6 days,4,DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+6,Pool excavation (+ dewatering),5.1,4 days,4,DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+7,"L1 beams + slab (form, rebar, pour)",3.2,12 days,5,DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+8,Pool shell: floor + walls,5.2,10 days,6,DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+9,FF columns,3.3,6 days,7,DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+10,Blockwork infill GF,4.1,10 days,7,DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+11,"Pool waterproofing, test fill, backfill",5.3,8 days,8,DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+12,Roof beams + roof slab,3.4,12 days,9,DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+13,"Strike props, roof waterproofing",3.5,8 days,12,DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+14,Blockwork infill FF,4.2,10 days,"12,10",DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+15,MEP rough-in,6.1,15 days,14,DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+16,"Plaster, screeds",6.2,15 days,"15,13",DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+17,"Windows, doors, finishes, MEP fit-off",6.3,25 days,16,DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+18,"Pool finishes + equipment, external works",7.1,10 days,"11,17",DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+19,"Snagging, handover",8.1,5 days,18,DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.

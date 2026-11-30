@@ -1,0 +1,170 @@
+{
+  "title": "RC column design",
+  "family": "US",
+  "inputs": {
+    "id": "rc_column_C1_maxN",
+    "family": "US",
+    "b_mm": 300.0,
+    "h_mm": 300.0,
+    "fc_MPa": 28.0,
+    "fy_MPa": 420.0,
+    "N_Ed_kN": 445.39,
+    "M_Ed_kNm": 10.69,
+    "bar_dia_mm": 16,
+    "n_bars_per_face": 3,
+    "exposure": "weather_bar_le_16",
+    "cover_mm": 50.0,
+    "link_dia_mm": 10,
+    "l0_m": 3.24,
+    "braced": false,
+    "_source": "CB1 / 1.2D+1.6L+0.5Lr from frame_analysis.json; l0 = k lu = 1.2 x 2.7 m (k PLACEHOLDER, sway frame). M_Ed = max(frame Mz 0.0 kNm, ACI min Pu(15+0.03h) = 10.69 kNm). Cover 50.0 mm = PLACEHOLDER \u2014 demo only, not site data."
+  },
+  "assumptions": [
+    "ACI specified cover for 'weather_bar_le_16' = 40 mm",
+    "Bars equally on the two faces perpendicular to bending; side bars ignored",
+    "Second-order effects NOT computed; slenderness only flagged",
+    "N_Ed_kN / M_Ed_kNm are factored ULS; M_Ed includes min. eccentricity by user",
+    "ACI r = 0.3h; braced limit 34-12(M1/M2) <= 40 (M1/M2 default +1.0, conservative); sway limit 22; l0_m = k*lu supplied by user",
+    "SLENDER column: second-order moments must be added - result is CHECK",
+    "SITE DATA (PLACEHOLDER \u2014 demo only, not site data): island Example Island (demo); basic wind speed 60 m/s (\u2248134 mph), risk category II, exposure C; seismic Ss 0.30 g / S1 0.10 g, site class D; allowable bearing 150 kPa; groundwater 1.0 m below grade; marine exposure ACI C2, cover 50 mm. f'c 28 MPa, fy 420 MPa.",
+    "ADDITIONAL PLACEHOLDERS added for the demo, not in the brief (PLACEHOLDER \u2014 demo only, not site data): soil unit weight 18 kN/m3, Ka 0.33, base friction 0.5, block wall 2.5 kPa, column k = 1.2, drift limit H/400, wind Cp/GCp coefficients, lap 40d, excavation working space 0.3 m; geometry and member sizes are demo trial sizes.",
+    "Input assembly (tributary loads, unit conversions, governing-force selection) by projects/DEMO_villa/03_calcs/inputs/build_inputs.py; all design checks by engine/*.py."
+  ],
+  "steps": [
+    "d' = 68 mm, As per face = 603 mm2, N_max = 1362 kN",
+    "Moment capacity at N_Ed = 73.7 kNm (strain compatibility)",
+    "k lu / r = 36.0; limit = 22.0"
+  ],
+  "checks": [
+    {
+      "name": "Axial N_Ed / N_max",
+      "demand": 445.39,
+      "capacity": 1362.3814981874627,
+      "unit": "kN",
+      "clause": "clause to be verified",
+      "utilization": 0.327,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Moment M_Ed / M_Rd(N_Ed)",
+      "demand": 10.69,
+      "capacity": 73.73882199129639,
+      "unit": "kNm",
+      "clause": "clause to be verified",
+      "utilization": 0.145,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Reinforcement ratio rho / rho_max",
+      "demand": 0.01340412865531645,
+      "capacity": 0.08,
+      "unit": "-",
+      "clause": "clause to be verified",
+      "utilization": 0.168,
+      "verdict": "PASS"
+    },
+    {
+      "name": "rho_min / rho",
+      "demand": 0.01,
+      "capacity": 0.01340412865531645,
+      "unit": "-",
+      "clause": "clause to be verified",
+      "utilization": 0.746,
+      "verdict": "PASS"
+    }
+  ],
+  "outputs": {
+    "slender": true,
+    "slenderness": 36.0,
+    "slenderness_limit": 22.0,
+    "N_max_kN": 1362.0,
+    "M_Rd_kNm": 73.7,
+    "interaction": [
+      {
+        "N_kN": -398.7,
+        "M_kNm": 8.3
+      },
+      {
+        "N_kN": 1.8,
+        "M_kNm": 51.0
+      },
+      {
+        "N_kN": 368.4,
+        "M_kNm": 75.9
+      },
+      {
+        "N_kN": 550.1,
+        "M_kNm": 71.6
+      },
+      {
+        "N_kN": 842.2,
+        "M_kNm": 67.7
+      },
+      {
+        "N_kN": 1087.8,
+        "M_kNm": 58.8
+      },
+      {
+        "N_kN": 1293.2,
+        "M_kNm": 44.2
+      },
+      {
+        "N_kN": 1362.4,
+        "M_kNm": 22.9
+      },
+      {
+        "N_kN": 1362.4,
+        "M_kNm": 6.3
+      },
+      {
+        "N_kN": 1362.4,
+        "M_kNm": 5.0
+      },
+      {
+        "N_kN": 1362.4,
+        "M_kNm": 3.9
+      },
+      {
+        "N_kN": 1362.4,
+        "M_kNm": 3.1
+      },
+      {
+        "N_kN": 1362.4,
+        "M_kNm": 2.3
+      },
+      {
+        "N_kN": 1362.4,
+        "M_kNm": 1.7
+      },
+      {
+        "N_kN": 1362.4,
+        "M_kNm": 1.2
+      },
+      {
+        "N_kN": 1362.4,
+        "M_kNm": 0.7
+      },
+      {
+        "N_kN": 1362.4,
+        "M_kNm": 0.3
+      },
+      {
+        "N_kN": 1362.4,
+        "M_kNm": 0.0
+      },
+      {
+        "N_kN": 1362.4,
+        "M_kNm": 0.0
+      },
+      {
+        "N_kN": 1362.4,
+        "M_kNm": 0.0
+      }
+    ]
+  },
+  "required_inputs": [
+    "second-order analysis (column is slender)"
+  ],
+  "stamp": "DRAFT \u2014 must be reviewed and sealed by a licensed professional engineer before construction.",
+  "verdict": "CHECK"
+}

@@ -1,0 +1,16 @@
+{
+  "family": "EC",
+  "i_mm_per_h": null,
+  "areas": [
+    {
+      "name": "roof",
+      "A_m2": 400,
+      "C": 0.95
+    },
+    {
+      "name": "paving",
+      "A_m2": 300,
+      "C": 0.85
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "family": "US",
+  "V_m_per_s": 60.0,
+  "z_m": 6.4,
+  "exposure": "C",
+  "Kzt": 1.0,
+  "Kd": 0.85,
+  "Ke": 1.0,
+  "GCpi": 0.0,
+  "surfaces": [
+    {
+      "name": "MWFRS windward wall (Cp 0.8, G=1 implied - conservative)",
+      "GCp": 0.8
+    },
+    {
+      "name": "MWFRS leeward wall (Cp -0.5, G=1 implied)",
+      "GCp": -0.5
+    }
+  ],
+  "_note": "Site values PLACEHOLDER \u2014 demo only, not site data. GCpi = 0 because internal pressure cancels in the net lateral MWFRS load. Cp values are placeholders - verify against ASCE 7 figures."
+}

@@ -1,0 +1,15 @@
+{
+  "id": "rc_slab_S1",
+  "family": "US",
+  "h_mm": 150.0,
+  "fc_MPa": 28.0,
+  "fy_MPa": 420.0,
+  "w_uls_kN_per_m2": 11.652,
+  "lx_m": 4.0,
+  "ly_m": 5.0,
+  "bar_dia_mm": 12,
+  "bar_spacing_mm": 200,
+  "exposure": "weather_bar_le_16",
+  "cover_mm": 50.0,
+  "_source": "Level 1 panel 4 x 5 m; w_uls = max ULS of engine.loads.combinations(US, G=7.15, Q=1.92). Cover 50.0 mm = PLACEHOLDER \u2014 demo only, not site data (soffit exposed to salt air)."
+}

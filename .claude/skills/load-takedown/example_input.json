@@ -1,0 +1,6 @@
+{"family": "EC",
+ "floors": [{"name": "Roof", "gk_kPa": 5.0, "qk_kPa": 0.4},
+            {"name": "Level 1", "gk_kPa": 6.5, "qk_kPa": 2.0},
+            {"name": "Ground", "gk_kPa": 6.5, "qk_kPa": 2.0}],
+ "columns": [{"id": "C1", "trib_area_m2": 24.0, "self_weight_kN_per_floor": 9.0},
+             {"id": "C2", "trib_area_m2": 12.0, "self_weight_kN_per_floor": 9.0}]}

@@ -1,0 +1,26 @@
+# DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+# Assumptions: Linear elastic first-order analysis (no P-Delta unless analysis='pdelta'); Loads and combination factors are taken from the input (generate them with loads.py); Section/material properties as input; verify against manufacturer tables; 2D frames ('plane': 'XY') restrain out-of-plane DOFs DZ, RX, RY at every node
+# SITE DATA (PLACEHOLDER — demo only, not site data): island Example Island (demo); basic wind speed 60 m/s (≈134 mph), risk category II, exposure C; seismic Ss 0.30 g / S1 0.10 g, site class D; allowable bearing 150 kPa; groundwater 1.0 m below grade; marine exposure ACI C2, cover 50 mm. f'c 28 MPa, fy 420 MPa.
+# ADDITIONAL PLACEHOLDERS added for the demo, not in the brief (PLACEHOLDER — demo only, not site data): soil unit weight 18 kN/m3, Ka 0.33, base friction 0.5, block wall 2.5 kPa, column k = 1.2, drift limit H/400, wind Cp/GCp coefficients, lap 40d, excavation working space 0.3 m; geometry and member sizes are demo trial sizes.
+# Input assembly (tributary loads, unit conversions, governing-force selection) by projects/DEMO_villa/03_calcs/inputs/build_inputs.py; all design checks by engine/*.py.
+combo,node,height_m,DX_mm,drift_ratio
+1.4D,A1,3.2,-0.0217,0.0
+1.4D,A2,6.4,0.0398,0.0
+1.2D+1.6L+0.5Lr,A1,3.2,-0.0187,0.0
+1.2D+1.6L+0.5Lr,A2,6.4,0.0403,0.0
+1.2D+1.6Lr+L,A1,3.2,-0.0223,0.0
+1.2D+1.6Lr+L,A2,6.4,0.0411,0.0
+1.2D+1.6Lr+0.5W,A1,3.2,2.2693,0.0007
+1.2D+1.6Lr+0.5W,A2,6.4,3.7242,0.0006
+1.2D+1.0W+L+0.5Lr,A1,3.2,4.5656,0.0014
+1.2D+1.0W+L+0.5Lr,A2,6.4,7.4108,0.0012
+0.9D+1.0W,A1,3.2,4.5709,0.0014
+0.9D+1.0W,A2,6.4,7.3979,0.0012
+SLS D+L,A1,3.2,-0.0175,0.0
+SLS D+L,A2,6.4,0.034,0.0
+D only,A1,3.2,-0.0155,0.0
+D only,A2,6.4,0.0285,0.0
+W only,A1,3.2,4.5848,0.0014
+W only,A2,6.4,7.3723,0.0012
+SLS drift 0.6W,A1,3.2,2.7509,0.0009
+SLS drift 0.6W,A2,6.4,4.4234,0.0007

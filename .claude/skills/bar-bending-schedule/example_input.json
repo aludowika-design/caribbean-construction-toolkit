@@ -1,0 +1,14 @@
+{
+  "bars": [
+    {
+      "mark": "01",
+      "member": "B1",
+      "d_mm": 12,
+      "shape_code": "11",
+      "A_mm": 500,
+      "B_mm": 300,
+      "n_members": 2,
+      "n_bars": 4
+    }
+  ]
+}

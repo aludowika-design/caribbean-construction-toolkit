@@ -1,0 +1,95 @@
+table,key,value,unit,note
+wsfu,lavatory,1.0,WSFU,"typical, verify with local code"
+wsfu,wc_tank,2.5,WSFU,"typical, verify with local code"
+wsfu,wc_flush_valve,5.0,WSFU,"typical, verify with local code"
+wsfu,shower,2.0,WSFU,"typical, verify with local code"
+wsfu,bathtub,4.0,WSFU,"typical, verify with local code"
+wsfu,kitchen_sink,1.5,WSFU,"typical, verify with local code"
+wsfu,dishwasher,1.5,WSFU,"typical, verify with local code"
+wsfu,washing_machine,4.0,WSFU,"typical, verify with local code"
+wsfu,urinal,4.0,WSFU,"typical, verify with local code"
+wsfu,hose_bibb,2.5,WSFU,"typical, verify with local code"
+dfu,lavatory,1,DFU,"typical, verify with local code"
+dfu,wc_tank,4,DFU,"typical, verify with local code"
+dfu,wc_flush_valve,4,DFU,"typical, verify with local code"
+dfu,shower,2,DFU,"typical, verify with local code"
+dfu,bathtub,2,DFU,"typical, verify with local code"
+dfu,kitchen_sink,2,DFU,"typical, verify with local code"
+dfu,dishwasher,2,DFU,"typical, verify with local code"
+dfu,washing_machine,3,DFU,"typical, verify with local code"
+dfu,urinal,2,DFU,"typical, verify with local code"
+dfu,floor_drain,2,DFU,"typical, verify with local code"
+hunter_tank,0,0.0,L/s,"WSFU->probable flow curve, typical, verify with local code"
+hunter_tank,5,0.25,L/s,"typical, verify with local code"
+hunter_tank,10,0.50,L/s,"typical, verify with local code"
+hunter_tank,20,0.88,L/s,"typical, verify with local code"
+hunter_tank,30,1.26,L/s,"typical, verify with local code"
+hunter_tank,50,1.83,L/s,"typical, verify with local code"
+hunter_tank,100,2.74,L/s,"typical, verify with local code"
+hunter_tank,200,4.04,L/s,"typical, verify with local code"
+hunter_tank,500,7.10,L/s,"typical, verify with local code"
+hunter_tank,1000,11.0,L/s,"typical, verify with local code"
+drain_branch,32,3,DFU max,"horizontal branch capacity by DN, typical, verify with local code"
+drain_branch,40,6,DFU max,"typical, verify with local code"
+drain_branch,50,12,DFU max,"typical, verify with local code"
+drain_branch,80,20,DFU max,"typical, verify with local code"
+drain_branch,100,160,DFU max,"typical, verify with local code"
+drain_branch,125,360,DFU max,"typical, verify with local code"
+drain_branch,150,620,DFU max,"typical, verify with local code"
+drain_slope1,80,20,DFU max,"building drain at 1% slope, typical, verify with local code"
+drain_slope1,100,180,DFU max,"typical, verify with local code"
+drain_slope1,125,390,DFU max,"typical, verify with local code"
+drain_slope1,150,700,DFU max,"typical, verify with local code"
+drain_slope2,80,27,DFU max,"building drain at 2% slope, typical, verify with local code"
+drain_slope2,100,216,DFU max,"typical, verify with local code"
+drain_slope2,125,480,DFU max,"typical, verify with local code"
+drain_slope2,150,840,DFU max,"typical, verify with local code"
+demand_factor,lighting,0.9,-,"typical, verify with local code"
+demand_factor,sockets,0.5,-,"typical, verify with local code"
+demand_factor,hvac,1.0,-,"typical, verify with local code"
+demand_factor,motors,0.8,-,"typical, verify with local code"
+demand_factor,water_heater,1.0,-,"typical, verify with local code"
+demand_factor,kitchen,0.7,-,"typical, verify with local code"
+demand_factor,other,1.0,-,"typical, verify with local code"
+ampacity_cu_pvc,1.5,17.5,A,"Cu PVC 70C, clipped direct, 30C ambient; typical, verify with local code"
+ampacity_cu_pvc,2.5,24,A,"typical, verify with local code"
+ampacity_cu_pvc,4,32,A,"typical, verify with local code"
+ampacity_cu_pvc,6,41,A,"typical, verify with local code"
+ampacity_cu_pvc,10,57,A,"typical, verify with local code"
+ampacity_cu_pvc,16,76,A,"typical, verify with local code"
+ampacity_cu_pvc,25,101,A,"typical, verify with local code"
+ampacity_cu_pvc,35,125,A,"typical, verify with local code"
+ampacity_cu_pvc,50,151,A,"typical, verify with local code"
+ampacity_cu_pvc,70,192,A,"typical, verify with local code"
+ampacity_cu_pvc,95,232,A,"typical, verify with local code"
+ampacity_cu_pvc,120,269,A,"typical, verify with local code"
+ampacity_cu_pvc,150,300,A,"typical, verify with local code"
+ampacity_cu_pvc,185,341,A,"typical, verify with local code"
+ampacity_cu_pvc,240,400,A,"typical, verify with local code"
+breaker,6,6,A,"standard ratings, typical"
+breaker,10,10,A,typical
+breaker,16,16,A,typical
+breaker,20,20,A,typical
+breaker,25,25,A,typical
+breaker,32,32,A,typical
+breaker,40,40,A,typical
+breaker,50,50,A,typical
+breaker,63,63,A,typical
+breaker,80,80,A,typical
+breaker,100,100,A,typical
+breaker,125,125,A,typical
+breaker,160,160,A,typical
+breaker,200,200,A,typical
+breaker,250,250,A,typical
+breaker,315,315,A,typical
+breaker,400,400,A,typical
+pipe_dn,15,15.8,mm ID,"nominal DN -> typical internal diameter, verify with product data"
+pipe_dn,20,20.9,mm ID,typical
+pipe_dn,25,26.6,mm ID,typical
+pipe_dn,32,35.1,mm ID,typical
+pipe_dn,40,40.9,mm ID,typical
+pipe_dn,50,52.5,mm ID,typical
+pipe_dn,65,62.7,mm ID,typical
+pipe_dn,80,77.9,mm ID,typical
+pipe_dn,100,102.3,mm ID,typical
+pipe_dn,150,154.1,mm ID,typical

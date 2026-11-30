@@ -1,0 +1,297 @@
+# DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+# Clause references only; check against your own licensed copy of the code.
+# Toolkit code-check starter rule set: European family (EN standards + the NATIONAL building regulation).
+#
+# Europe has no single building code: egress, areas and ventilation limits are national (for example
+# Bouwbesluit / Besluit bouwwerken leefomgeving in NL, Approved Documents in the UK). EN product/system
+# standards (EN 12845 / EN 16925 sprinklers, EN 54 detection, EN 14604 smoke alarms, EN 12056 drainage)
+# carry part of the rest. The project must say which national regulation applies.
+#
+# NOTHING IN THIS FILE IS VERIFIED. Every limit is a typical starting value, not read from a code text.
+# - clause: "clause to be verified"; source_document: null; verified: false (always, until the user
+#   supplies the code text — see .claude/skills/code-check/SKILL.md "How to verify a rule").
+# - every numeric limit is {value, unit, limit_source}.
+rule_set: EC_generic
+family: EC
+stamp: "DRAFT — must be reviewed and sealed by a licensed professional engineer before construction."
+editions: "to be confirmed by the project (national regulation + EN editions)"
+source_documents_needed:
+  - "National building regulation that applies to the project (fire safety, egress, ventilation)"
+  - "EN 12845 / EN 16925 (sprinklers) or national sprinkler standard"
+  - "EN 54 series / national fire alarm standard; EN 14604 (smoke alarms)"
+  - "EN 12056 series (gravity drainage) + national annex"
+  - "National electrical installation standard (HD 60364 based)"
+rules:
+  - id: EC-EGR-01
+    check: "Each storey has the required number of exits for its number of dwelling units (two exits, unless the single-exit limits on units per storey and number of storeys are met)."
+    family: EC
+    code: "national building regulation (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_exits_per_storey
+    params:
+      min_exits_per_storey: {value: 2, unit: "-", limit_source: "typical value — confirm against code text"}
+      single_exit_max_units_per_storey: {value: 4, unit: "units", limit_source: "typical value — confirm against code text"}
+      single_exit_max_storeys: {value: 4, unit: "storeys", limit_source: "typical value — confirm against code text"}
+
+  - id: EC-EGR-02
+    check: "Floor area per storey (fire compartment) does not exceed the maximum compartment area."
+    family: EC
+    code: "national building regulation (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_floor_area
+    params:
+      max_floor_area_m2: {value: 1000, unit: "m2", limit_source: "typical value — confirm against code text"}
+
+  - id: EC-EGR-03
+    check: "Escape route length from the most remote point of every occupied space to the nearest exit door does not exceed the limit."
+    family: EC
+    code: "national building regulation (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_travel_distance
+    params:
+      max_travel_distance_m: {value: 30, unit: "m", limit_source: "typical value — confirm against code text"}
+      straight_line_factor: {value: 1.5, unit: "-", limit_source: "typical value — confirm against code text"}
+      exclude_space_types: [stair, shaft, elevator, exterior]
+
+  - id: EC-EGR-04
+    check: "Every exit door swings in the direction of escape (toward the exit / to_space)."
+    family: EC
+    code: "national building regulation / EN 1125 / EN 179 (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_exit_door_swing
+    params:
+      required_swing: out
+
+  - id: EC-EGR-05
+    check: "Every bedroom has an escape/rescue window meeting minimum openable area, width, height and maximum sill height."
+    family: EC
+    code: "national building regulation (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_escape_windows
+    params:
+      min_openable_area_m2: {value: 0.33, unit: "m2", limit_source: "typical value — confirm against code text"}
+      min_clear_width_mm: {value: 450, unit: "mm", limit_source: "typical value — confirm against code text"}
+      min_clear_height_mm: {value: 450, unit: "mm", limit_source: "typical value — confirm against code text"}
+      max_sill_height_mm: {value: 1100, unit: "mm", limit_source: "typical value — confirm against code text"}
+
+  - id: EC-FIRE-01
+    check: "Stair and lift shaft enclosures have at least the required fire resistance (EI) for the number of storeys."
+    family: EC
+    code: "national building regulation; classification EN 13501-2 (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_enclosure_rating
+    params:
+      core_types: [stair, elevator]
+      storeys_threshold: {value: 4, unit: "storeys", limit_source: "typical value — confirm against code text"}
+      min_rating_h_below_threshold: {value: 1, unit: "h", limit_source: "typical value — confirm against code text"}
+      min_rating_h_at_or_above_threshold: {value: 1.5, unit: "h", limit_source: "typical value — confirm against code text"}
+
+  - id: EC-FIRE-02
+    check: "Lift shafts are separate from protected escape stair enclosures."
+    family: EC
+    code: "national building regulation (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_stair_elevator_separation
+    params:
+      max_overlap_m2: {value: 0.01, unit: "m2", limit_source: "typical value — confirm against code text"}
+
+  - id: EC-FIRE-03
+    check: "The fire brigade inlet (dry/wet riser or sprinkler inlet) is on the exterior and within the limit distance of the fire appliance access point."
+    family: EC
+    code: "national regulation / fire brigade requirements (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_fdc_location
+    params:
+      max_offset_from_facade_m: {value: 1.0, unit: "m", limit_source: "typical value — confirm against code text"}
+      max_distance_to_access_m: {value: 18, unit: "m", limit_source: "typical value — confirm against code text"}
+
+  - id: EC-FA-01
+    check: "A manual call point is within the limit distance of every storey exit / exit door."
+    family: EC
+    code: "EN 54-11 / national fire alarm standard (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_pull_stations
+    params:
+      max_distance_from_exit_door_m: {value: 1.5, unit: "m", limit_source: "typical value — confirm against code text"}
+
+  - id: EC-FA-02
+    check: "Every bedroom has a smoke alarm / detector."
+    family: EC
+    code: "EN 14604 / national regulation (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_smoke_in_bedrooms
+    params:
+      bedroom_types: [bedroom]
+
+  - id: EC-FA-03
+    check: "A smoke alarm is installed in the circulation space outside each bedroom, within the limit distance of the bedroom door."
+    family: EC
+    code: "national regulation / national fire alarm standard (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_smoke_outside_sleeping
+    params:
+      bedroom_types: [bedroom]
+      ignore_adjacent_types: [bathroom, bath, wc, toilet, closet, wardrobe]
+      max_distance_from_bedroom_door_m: {value: 7.5, unit: "m", limit_source: "typical value — confirm against code text"}
+
+  - id: EC-SPR-01
+    check: "Every sprinklered space has enough heads for its floor area (area per head not above the maximum coverage)."
+    family: EC
+    code: "EN 12845 / EN 16925 (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_sprinkler_coverage
+    params:
+      max_coverage_per_head_m2: {value: 21, unit: "m2", limit_source: "typical value — confirm against code text"}
+      exempt_space_types: [shaft, exterior]
+
+  - id: EC-SPR-02
+    check: "Each escape stair has a riser landing valve on every level it serves (when a dry/wet riser is required)."
+    family: EC
+    code: "national regulation / fire brigade requirements (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_standpipe_valves
+    params:
+      required_from_storeys: {value: 6, unit: "storeys", limit_source: "typical value — confirm against code text"}
+      max_distance_from_stair_m: {value: 1.0, unit: "m", limit_source: "typical value — confirm against code text"}
+
+  - id: EC-ELEC-01
+    check: "No socket outlets inside protected stair enclosures."
+    family: EC
+    code: "national regulation / HD 60364 based standard (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_no_receptacles_in_stairs
+    params:
+      max_receptacles: {value: 0, unit: "-", limit_source: "typical value — confirm against code text"}
+
+  - id: EC-PLB-01
+    check: "Unvented fixture branch (trap arm) length does not exceed the maximum for its pipe size."
+    family: EC
+    code: "EN 12056-2 + national annex (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_trap_arm_length
+    params:
+      max_length_m_by_size_mm:
+        value: {32: 1.7, 40: 3.0, 50: 4.0, 75: 4.0, 100: 6.0}
+        unit: "m"
+        limit_source: "typical value — confirm against code text"
+
+  - id: EC-PLB-02
+    check: "Every drained fixture is connected to a vent (or the branch is within unvented limits stated by the code)."
+    family: EC
+    code: "EN 12056-2 + national annex (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_fixture_venting
+    params:
+      vented_fixture_types: [wc, basin, shower, tub, sink, washer, dishwasher]
+
+  - id: EC-PLB-03
+    check: "Each dwelling unit has one water submeter."
+    family: EC
+    code: "national regulation / utility rules (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_submeters
+    params:
+      min_submeters_per_unit: {value: 1, unit: "-", limit_source: "typical value — confirm against code text"}
+
+  - id: EC-MECH-01
+    check: "Tumble dryer exhaust duct developed length (straight length plus elbow equivalents) does not exceed the limit."
+    family: EC
+    code: "manufacturer instructions / national regulation (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_dryer_duct
+    params:
+      max_developed_length_m: {value: 6.0, unit: "m", limit_source: "typical value — confirm against code text"}
+      equiv_length_90_elbow_m: {value: 1.0, unit: "m", limit_source: "typical value — confirm against code text"}
+      equiv_length_45_elbow_m: {value: 0.5, unit: "m", limit_source: "typical value — confirm against code text"}
+
+  - id: EC-MECH-02
+    check: "Every bathroom / toilet has mechanical exhaust at or above the minimum airflow."
+    family: EC
+    code: "national regulation / EN 16798 series (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_exhaust_airflow
+    params:
+      space_types: [bathroom, bath, wc, toilet]
+      min_airflow_l_s: {value: 15, unit: "L/s", limit_source: "typical value — confirm against code text"}
+
+  - id: EC-MECH-03
+    check: "Every kitchen has mechanical exhaust at or above the minimum airflow."
+    family: EC
+    code: "national regulation / EN 16798 series (to be confirmed)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_exhaust_airflow
+    params:
+      space_types: [kitchen]
+      min_airflow_l_s: {value: 21, unit: "L/s", limit_source: "typical value — confirm against code text"}
+
+  - id: EC-COORD-01
+    check: "The coordinated model has zero clashes (hard and clearance) in the clash report from engine/clash.py."
+    family: EC
+    code: "project coordination requirement (not a code clause)"
+    clause: "clause to be verified"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_zero_clashes
+    params:
+      max_clashes: {value: 0, unit: "-", limit_source: "typical value — confirm against code text"}

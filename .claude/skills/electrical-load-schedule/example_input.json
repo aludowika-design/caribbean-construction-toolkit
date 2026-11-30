@@ -1,0 +1,1 @@
+{"family":"EC","V_3ph_V":400,"V_1ph_V":230,"vd_limit_pct":3,"circuits":[{"name":"Lighting L1","P_kW":1.2,"pf":0.95,"phases":1,"L_m":25,"category":"lighting"},{"name":"AC unit","P_kW":10,"pf":0.85,"phases":3,"L_m":30,"category":"hvac"}]}

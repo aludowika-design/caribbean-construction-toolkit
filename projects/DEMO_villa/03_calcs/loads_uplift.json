@@ -1,0 +1,42 @@
+{
+  "title": "Roof / canopy wind uplift",
+  "family": "US",
+  "inputs": {
+    "family": "US",
+    "q_kPa": 1.7092,
+    "c_net": -1.08,
+    "area_m2": 120.0,
+    "gk_kPa": 5.85,
+    "_note": "Whole roof slab, MWFRS Cp -0.9 minus GCpi +0.18 (placeholders); q from wind_roof_cc (PLACEHOLDER \u2014 demo only, not site data)."
+  },
+  "assumptions": [
+    "Favourable dead factor 0.9, wind factor 1.0 (US).",
+    "SITE DATA (PLACEHOLDER \u2014 demo only, not site data): island Example Island (demo); basic wind speed 60 m/s (\u2248134 mph), risk category II, exposure C; seismic Ss 0.30 g / S1 0.10 g, site class D; allowable bearing 150 kPa; groundwater 1.0 m below grade; marine exposure ACI C2, cover 50 mm. f'c 28 MPa, fy 420 MPa.",
+    "ADDITIONAL PLACEHOLDERS added for the demo, not in the brief (PLACEHOLDER \u2014 demo only, not site data): soil unit weight 18 kN/m3, Ka 0.33, base friction 0.5, block wall 2.5 kPa, column k = 1.2, drift limit H/400, wind Cp/GCp coefficients, lap 40d, excavation working space 0.3 m; geometry and member sizes are demo trial sizes.",
+    "Input assembly (tributary loads, unit conversions, governing-force selection) by projects/DEMO_villa/03_calcs/inputs/build_inputs.py; all design checks by engine/*.py."
+  ],
+  "steps": [
+    "Uplift = |c_net| q A = 221.51 kN",
+    "Dead = gk A = 702.00 kN",
+    "Net design uplift = 1.0W - 0.9G = -410.29 kN"
+  ],
+  "checks": [
+    {
+      "name": "Dead load resists uplift",
+      "demand": 221.51232000000002,
+      "capacity": 631.8000000000001,
+      "unit": "kN",
+      "clause": "clause to be verified",
+      "utilization": 0.351,
+      "verdict": "PASS"
+    }
+  ],
+  "outputs": {
+    "uplift_kN": 221.512,
+    "dead_kN": 702.0,
+    "net_uplift_kN": 0.0
+  },
+  "required_inputs": [],
+  "stamp": "DRAFT \u2014 must be reviewed and sealed by a licensed professional engineer before construction.",
+  "verdict": "PASS"
+}

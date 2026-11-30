@@ -1,0 +1,1 @@
+{"family":"US","hazard":"OH1","rooms":[{"name":"Office","L_m":10,"W_m":8}],"K_factor":80,"pipe":{"L_m":50,"d_mm":80,"C":120,"dz_m":6},"supply_pressure_bar":5,"supply_flow_Lmin":2000}

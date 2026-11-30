@@ -1,0 +1,11 @@
+{
+  "rfi_no": "001",
+  "project": "Demo",
+  "to": "Structural engineer",
+  "from": "Contractor",
+  "subject": "Slab edge detail",
+  "question": "Confirm edge thickening at grid A.",
+  "assumptions": [
+    "Drawing rev B"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+ "boq_xlsx": "projects/DEMO_villa/06_boq/boq_takeoff.xlsx",
+ "contingency_pct": 10,
+ "overhead_pct": 15,
+ "profit_pct": 10,
+ "n_periods": 7,
+ "_note": "Mark-ups are EXAMPLE values, not confirmed for this project. n_periods = ceil(CPM duration / 22 working days per month)."
+}

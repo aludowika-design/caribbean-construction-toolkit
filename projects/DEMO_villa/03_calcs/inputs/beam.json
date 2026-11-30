@@ -1,0 +1,19 @@
+{
+  "id": "rc_beam_B1",
+  "family": "US",
+  "b_mm": 250.0,
+  "h_mm": 500.0,
+  "fc_MPa": 28.0,
+  "fy_MPa": 420.0,
+  "M_Ed_kNm": 124.91,
+  "V_Ed_kN": 132.83,
+  "bar_dia_mm": 20.0,
+  "n_bars": 3,
+  "exposure": "weather_bar_ge_19",
+  "cover_mm": 50.0,
+  "link_dia_mm": 10.0,
+  "Asw_mm2": 157.1,
+  "s_mm": 150,
+  "bar_spacing_mm": 55.0,
+  "_source": "Mu from BAB1 / 1.2D+1.0W+L+0.5Lr; Vu from BAB1 / 1.2D+1.6L+0.5Lr (frame_analysis.json, member abs max incl. centreline values - conservative). Cover 50.0 mm = PLACEHOLDER \u2014 demo only, not site data (marine C2); engine has no 'C2' key for US, so ACI condition 'weather_bar_ge_19' (50 mm) with cover override is used."
+}

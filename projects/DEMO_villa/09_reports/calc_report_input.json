@@ -1,0 +1,22 @@
+{
+ "project": "DEMO_villa \u2014 Demo A 2-storey RC villa + pool (PLACEHOLDER site data \u2014 demo only, not site data)",
+ "results": [
+  "projects/DEMO_villa/03_calcs/wind_mwfrs/loads_wind.json",
+  "projects/DEMO_villa/03_calcs/wind_roof_cc/loads_wind.json",
+  "projects/DEMO_villa/03_calcs/loads_uplift.json",
+  "projects/DEMO_villa/03_calcs/loads_takedown.json",
+  "projects/DEMO_villa/03_calcs/loads_seismic.json",
+  "projects/DEMO_villa/03_calcs/frame_analysis.json",
+  "projects/DEMO_villa/03_calcs/rc_beam_B1.json",
+  "projects/DEMO_villa/03_calcs/rc_column_C1_maxN.json",
+  "projects/DEMO_villa/03_calcs/rc_column_C1_maxM.json",
+  "projects/DEMO_villa/03_calcs/rc_slab_S1.json",
+  "projects/DEMO_villa/03_calcs/footing_pad.json",
+  "projects/DEMO_villa/03_calcs/footing_stability.json",
+  "projects/DEMO_villa/03_calcs/pool_shell.json",
+  "projects/DEMO_villa/06_boq/takeoff.json",
+  "projects/DEMO_villa/06_boq/bbs.json",
+  "projects/DEMO_villa/07_cost/boq_takeoff_estimate.json",
+  "projects/DEMO_villa/08_schedule/schedule.json"
+ ]
+}

@@ -1,0 +1,96 @@
+# DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+# Assumptions: Linear elastic first-order analysis (no P-Delta unless analysis='pdelta'); Loads and combination factors are taken from the input (generate them with loads.py); Section/material properties as input; verify against manufacturer tables; 2D frames ('plane': 'XY') restrain out-of-plane DOFs DZ, RX, RY at every node
+# SITE DATA (PLACEHOLDER — demo only, not site data): island Example Island (demo); basic wind speed 60 m/s (≈134 mph), risk category II, exposure C; seismic Ss 0.30 g / S1 0.10 g, site class D; allowable bearing 150 kPa; groundwater 1.0 m below grade; marine exposure ACI C2, cover 50 mm. f'c 28 MPa, fy 420 MPa.
+# ADDITIONAL PLACEHOLDERS added for the demo, not in the brief (PLACEHOLDER — demo only, not site data): soil unit weight 18 kN/m3, Ka 0.33, base friction 0.5, block wall 2.5 kPa, column k = 1.2, drift limit H/400, wind Cp/GCp coefficients, lap 40d, excavation working space 0.3 m; geometry and member sizes are demo trial sizes.
+# Input assembly (tributary loads, unit conversions, governing-force selection) by projects/DEMO_villa/03_calcs/inputs/build_inputs.py; all design checks by engine/*.py.
+combo,node,FX_kN,FY_kN,FZ_kN,MZ_kNm
+1.4D,A0,11.2896,179.4601,0.0,-12.092
+1.4D,A1,0.0,0.0,0.0,0.0
+1.4D,A2,0.0,0.0,0.0,0.0
+1.4D,B0,0.0,430.3298,0.0,0.0
+1.4D,B1,0.0,0.0,0.0,0.0
+1.4D,B2,0.0,0.0,0.0,0.0
+1.4D,C0,-11.2896,179.4601,0.0,12.092
+1.4D,C1,0.0,0.0,0.0,0.0
+1.4D,C2,0.0,0.0,0.0,0.0
+1.2D+1.6L+0.5Lr,A0,13.4291,186.5959,0.0,-14.3673
+1.2D+1.6L+0.5Lr,A1,0.0,0.0,0.0,0.0
+1.2D+1.6L+0.5Lr,A2,0.0,0.0,0.0,0.0
+1.2D+1.6L+0.5Lr,B0,-0.0,445.3882,0.0,0.0
+1.2D+1.6L+0.5Lr,B1,0.0,0.0,0.0,0.0
+1.2D+1.6L+0.5Lr,B2,0.0,0.0,0.0,0.0
+1.2D+1.6L+0.5Lr,C0,-13.4291,186.5959,0.0,14.3673
+1.2D+1.6L+0.5Lr,C1,0.0,0.0,0.0,0.0
+1.2D+1.6L+0.5Lr,C2,0.0,0.0,0.0,0.0
+1.2D+1.6Lr+L,A0,11.7037,185.2694,0.0,-12.5351
+1.2D+1.6Lr+L,A1,0.0,0.0,0.0,0.0
+1.2D+1.6Lr+L,A2,0.0,0.0,0.0,0.0
+1.2D+1.6Lr+L,B0,-0.0,444.2011,0.0,0.0
+1.2D+1.6Lr+L,B1,0.0,0.0,0.0,0.0
+1.2D+1.6Lr+L,B2,0.0,0.0,0.0,0.0
+1.2D+1.6Lr+L,C0,-11.7037,185.2694,0.0,12.5351
+1.2D+1.6Lr+L,C1,0.0,0.0,0.0,0.0
+1.2D+1.6Lr+L,C2,0.0,0.0,0.0,0.0
+1.2D+1.6Lr+0.5W,A0,2.8495,154.004,0.0,2.169
+1.2D+1.6Lr+0.5W,A1,0.0,0.0,0.0,0.0
+1.2D+1.6Lr+0.5W,A2,0.0,0.0,0.0,0.0
+1.2D+1.6Lr+0.5W,B0,-8.0755,382.4957,0.0,13.8349
+1.2D+1.6Lr+0.5W,B1,0.0,0.0,0.0,0.0
+1.2D+1.6Lr+0.5W,B2,0.0,0.0,0.0,0.0
+1.2D+1.6Lr+0.5W,C0,-16.1054,164.5203,0.0,22.4291
+1.2D+1.6Lr+0.5W,C1,0.0,0.0,0.0,0.0
+1.2D+1.6Lr+0.5W,C2,0.0,0.0,0.0,0.0
+1.2D+1.0W+L+0.5Lr,A0,-0.8881,149.0159,0.0,11.4261
+1.2D+1.0W+L+0.5Lr,A1,0.0,0.0,0.0,0.0
+1.2D+1.0W+L+0.5Lr,A2,0.0,0.0,0.0,0.0
+1.2D+1.0W+L+0.5Lr,B0,-16.151,379.5956,0.0,27.6698
+1.2D+1.0W+L+0.5Lr,B1,0.0,0.0,0.0,0.0
+1.2D+1.0W+L+0.5Lr,B2,0.0,0.0,0.0,0.0
+1.2D+1.0W+L+0.5Lr,C0,-25.6239,170.0485,0.0,37.77
+1.2D+1.0W+L+0.5Lr,C1,0.0,0.0,0.0,0.0
+1.2D+1.0W+L+0.5Lr,C2,0.0,0.0,0.0,0.0
+0.9D+1.0W,A0,-5.6061,88.4805,0.0,16.4707
+0.9D+1.0W,A1,0.0,0.0,0.0,0.0
+0.9D+1.0W,A2,0.0,0.0,0.0,0.0
+0.9D+1.0W,B0,-16.151,235.5415,0.0,27.6698
+0.9D+1.0W,B1,0.0,0.0,0.0,0.0
+0.9D+1.0W,B2,0.0,0.0,0.0,0.0
+0.9D+1.0W,C0,-20.9058,109.5131,0.0,32.7254
+0.9D+1.0W,C1,0.0,0.0,0.0,0.0
+0.9D+1.0W,C2,0.0,0.0,0.0,0.0
+SLS D+L,A0,10.2393,154.5231,0.0,-10.962
+SLS D+L,A1,0.0,0.0,0.0,0.0
+SLS D+L,A2,0.0,0.0,0.0,0.0
+SLS D+L,B0,-0.0,369.9037,0.0,0.0
+SLS D+L,B1,0.0,0.0,0.0,0.0
+SLS D+L,B2,0.0,0.0,0.0,0.0
+SLS D+L,C0,-10.2393,154.5231,0.0,10.962
+SLS D+L,C1,0.0,0.0,0.0,0.0
+SLS D+L,C2,0.0,0.0,0.0,0.0
+D only,A0,8.064,128.1858,0.0,-8.6372
+D only,A1,0.0,0.0,0.0,0.0
+D only,A2,0.0,0.0,0.0,0.0
+D only,B0,0.0,307.3784,0.0,-0.0
+D only,B1,0.0,0.0,0.0,0.0
+D only,B2,0.0,0.0,0.0,0.0
+D only,C0,-8.064,128.1858,0.0,8.6372
+D only,C1,0.0,0.0,0.0,0.0
+D only,C2,0.0,0.0,0.0,0.0
+W only,A0,-12.8637,-26.8867,0.0,24.2441
+W only,A1,0.0,0.0,0.0,0.0
+W only,A2,0.0,0.0,0.0,0.0
+W only,B0,-16.151,-41.0991,0.0,27.6698
+W only,B1,0.0,0.0,0.0,0.0
+W only,B2,0.0,0.0,0.0,0.0
+W only,C0,-13.6482,-5.8541,0.0,24.952
+W only,C1,0.0,0.0,0.0,0.0
+W only,C2,0.0,0.0,0.0,0.0
+SLS drift 0.6W,A0,-7.7182,-16.132,0.0,14.5465
+SLS drift 0.6W,A1,0.0,0.0,0.0,0.0
+SLS drift 0.6W,A2,0.0,0.0,0.0,0.0
+SLS drift 0.6W,B0,-9.6906,-24.6595,0.0,16.6019
+SLS drift 0.6W,B1,0.0,0.0,0.0,0.0
+SLS drift 0.6W,B2,0.0,0.0,0.0,0.0
+SLS drift 0.6W,C0,-8.1889,-3.5125,0.0,14.9712
+SLS drift 0.6W,C1,0.0,0.0,0.0,0.0
+SLS drift 0.6W,C2,0.0,0.0,0.0,0.0

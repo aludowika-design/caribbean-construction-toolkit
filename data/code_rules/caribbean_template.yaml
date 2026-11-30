@@ -1,0 +1,171 @@
+# DRAFT — must be reviewed and sealed by a licensed professional engineer before construction.
+# Clause references only; check against your own licensed copy of the code.
+# Toolkit code-check TEMPLATE rule set: island planning / zoning style rules (setbacks, height, coverage, parking).
+#
+# EVERY VALUE IN THIS FILE IS A PLACEHOLDER. Copy this file, rename it for your island or municipality and fill
+# in the limits from your local planning authority. Nothing here is verified or taken from any code text.
+# - clause: "clause to be verified — fill in from your local planning authority"
+# - source_document: null; verified: false (always, until you supply the local text and read the clause there).
+# - scope: project_specific rules stay CHECK until site.confirmed_limits[rule id] is set for the plot.
+# - every numeric limit is {value, unit, limit_source}.
+rule_set: caribbean_template
+family: local
+stamp: "DRAFT — must be reviewed and sealed by a licensed professional engineer before construction."
+editions: "to be confirmed by the project (local planning regulation, zoning plan, building ordinance)"
+source_documents_needed:
+  - "Local zoning plan / planning regulation for the plot"
+  - "Local building ordinance (setbacks, height, coverage)"
+  - "Survey of the plot (boundary coordinates, ground levels)"
+rules:
+  - id: LOC-ZON-01
+    check: "Building footprint keeps the minimum setback from side and rear plot boundaries."
+    family: local
+    code: "local planning regulation (to be confirmed)"
+    clause: "clause to be verified — fill in from your local planning authority"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_site_setback
+    params:
+      edges: side_rear
+      min_setback_m: {value: 2.5, unit: "m", limit_source: "placeholder — confirm against code text"}
+
+  - id: LOC-ZON-02
+    check: "Building footprint keeps the minimum setback from the front (road side) plot boundary."
+    family: local
+    code: "local planning regulation (to be confirmed)"
+    clause: "clause to be verified — fill in from your local planning authority"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_site_setback
+    params:
+      edges: front
+      min_setback_m: {value: 1.0, unit: "m", limit_source: "placeholder — confirm against code text"}
+
+  - id: LOC-ZON-03
+    check: "Free space to the boundary grows with facade height above a threshold height."
+    family: local
+    code: "local planning regulation (to be confirmed)"
+    clause: "clause to be verified — fill in from your local planning authority"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_vrije_ruimte
+    params:
+      facade_height_threshold_m: {value: 5.0, unit: "m", limit_source: "placeholder — confirm against code text"}
+      ratio_of_facade_height: {value: 0.5, unit: "-", limit_source: "placeholder — confirm against code text"}
+
+  - id: LOC-ZON-04
+    check: "Outbuildings inside the free-space strip along the boundary stay below the maximum height."
+    family: local
+    code: "local planning regulation (to be confirmed)"
+    clause: "clause to be verified — fill in from your local planning authority"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_outbuildings_height
+    params:
+      vrije_ruimte_width_m: {value: 2.5, unit: "m", limit_source: "placeholder — confirm against code text"}
+      max_height_m: {value: 1.5, unit: "m", limit_source: "placeholder — confirm against code text"}
+
+  - id: LOC-ZON-05
+    check: "Swimming pool keeps the minimum distance to the plot boundary."
+    family: local
+    code: "local planning regulation (to be confirmed)"
+    clause: "clause to be verified — fill in from your local planning authority"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_pool_distance
+    params:
+      min_distance_m: {value: 1.0, unit: "m", limit_source: "placeholder — confirm against code text"}
+
+  - id: LOC-ZON-06
+    check: "Building height above the lowest original ground does not exceed the maximum."
+    family: local
+    code: "local planning regulation (to be confirmed)"
+    clause: "clause to be verified — fill in from your local planning authority"
+    source_document: null
+    source_page: null
+    verified: false
+    scope: project_specific
+    function: check_building_height
+    params:
+      max_building_height_m: {value: 6.0, unit: "m", limit_source: "placeholder — confirm against code text"}
+
+  - id: LOC-ZON-07
+    check: "Plot area per dwelling is not below the minimum."
+    family: local
+    code: "local planning regulation (to be confirmed)"
+    clause: "clause to be verified — fill in from your local planning authority"
+    source_document: null
+    source_page: null
+    verified: false
+    scope: project_specific
+    function: check_density
+    params:
+      min_land_per_dwelling_m2: {value: 1000, unit: "m2", limit_source: "placeholder — confirm against code text"}
+
+  - id: LOC-ZON-08
+    check: "Number of main buildings per hectare does not exceed the maximum."
+    family: local
+    code: "local planning regulation (to be confirmed)"
+    clause: "clause to be verified — fill in from your local planning authority"
+    source_document: null
+    source_page: null
+    verified: false
+    scope: project_specific
+    function: check_main_buildings_per_ha
+    params:
+      max_main_buildings_per_ha: {value: 3, unit: "1/ha", limit_source: "placeholder — confirm against code text"}
+
+  - id: LOC-ZON-09
+    check: "Building footprint lies inside the plot boundary."
+    family: local
+    code: "local planning regulation (to be confirmed)"
+    clause: "clause to be verified — fill in from your local planning authority"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_within_plot
+    params:
+      max_area_outside_m2: {value: 0.0, unit: "m2", limit_source: "placeholder — confirm against code text"}
+
+  - id: LOC-ZON-10
+    check: "Parking spaces provided meet the minimum per dwelling."
+    family: local
+    code: "local planning regulation (to be confirmed)"
+    clause: "clause to be verified — fill in from your local planning authority"
+    source_document: null
+    source_page: null
+    verified: false
+    scope: project_specific
+    function: check_parking
+    params:
+      min_spaces_per_dwelling: {value: 1.0, unit: "spaces", limit_source: "placeholder — confirm against code text"}
+
+  - id: LOC-ZON-11
+    check: "Fire water well / hydrant is within the maximum distance of the building."
+    family: local
+    code: "local fire authority (to be confirmed)"
+    clause: "clause to be verified — fill in from your local planning authority"
+    source_document: null
+    source_page: null
+    verified: false
+    scope: project_specific
+    function: check_fire_well_distance
+    params:
+      max_distance_m: {value: 100.0, unit: "m", limit_source: "placeholder — confirm against code text"}
+
+  - id: LOC-ZON-12
+    check: "Planning authority confirms the applicable zone, permitted use and coverage."
+    family: local
+    code: "local planning authority (to be confirmed)"
+    clause: "clause to be verified — fill in from your local planning authority"
+    source_document: null
+    source_page: null
+    verified: false
+    function: check_authority_input
+    params:
+      required_input: "written confirmation of zone, permitted use and maximum coverage from the local planning authority"

@@ -1,0 +1,24 @@
+#!/bin/bash
+# Caribbean Construction Toolkit launcher: ca <peek|redact|sketchup|run> [args]
+set -euo pipefail
+SELF="${BASH_SOURCE[0]}"
+while [ -L "$SELF" ]; do
+  LINK="$(readlink "$SELF")"
+  case "$LINK" in /*) SELF="$LINK" ;; *) SELF="$(dirname "$SELF")/$LINK" ;; esac
+done
+ROOT="$(cd "$(dirname "$SELF")/.." && pwd)"
+# Python: CA_PYTHON override, else repo .venv, else python3 on PATH
+if [ -n "${CA_PYTHON:-}" ]; then PY="$CA_PYTHON"
+elif [ -x "$ROOT/.venv/bin/python" ]; then PY="$ROOT/.venv/bin/python"
+else PY="$(command -v python3)"; fi
+cmd="${1:-help}"; shift || true
+case "$cmd" in
+  peek)         exec "$PY" "$ROOT/engine/peek.py" "$@" ;;
+  redact)       exec "$PY" "$ROOT/engine/redact.py" "$@" ;;
+  sketchup)     exec "$PY" "$ROOT/engine/sketchup.py" "$@" ;;
+  run)          # run a Python script that lives inside this toolkit's engine/ or projects/ only
+                f="$(cd "$(dirname "$1")" && pwd)/$(basename "$1")"; shift
+                case "$f" in "$ROOT"/engine/*|"$ROOT"/projects/*|"$ROOT"/skills/*) exec "$PY" "$f" "$@" ;;
+                  *) echo "ca run: only scripts inside $ROOT/{engine,projects,skills}"; exit 2 ;; esac ;;
+  *) echo "usage: ca peek <file> | redact ... | sketchup ... | run <script inside engine/, projects/ or skills/>"; exit 1 ;;
+esac

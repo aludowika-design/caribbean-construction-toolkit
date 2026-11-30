@@ -1,0 +1,12 @@
+{"family":"EC","plane":"XY",
+ "nodes":{"A":[0,0,0],"B":[0,3,0],"C":[5,3,0],"D":[5,0,0]},
+ "materials":{"steel":{"E_MPa":210000,"G_MPa":81000,"nu":0.3,"rho_kg_m3":7850}},
+ "sections":{"IPE300":{"A_mm2":5380,"Iy_mm4":6040000,"Iz_mm4":83560000,"J_mm4":201000}},
+ "members":[{"name":"C1","i":"A","j":"B","material":"steel","section":"IPE300"},
+            {"name":"B1","i":"B","j":"C","material":"steel","section":"IPE300"},
+            {"name":"C2","i":"D","j":"C","material":"steel","section":"IPE300"}],
+ "supports":{"A":"fixed","D":"fixed"},
+ "member_loads":[{"member":"B1","dir":"Fy","w_kN_per_m":-8,"case":"D"}],
+ "node_loads":[{"node":"B","dir":"FX","P_kN":5,"case":"W"}],
+ "combos":{"ULS1":{"D":1.35,"W":1.5},"SLS":{"D":1.0,"W":1.0}},
+ "drift_nodes":{"B":3.0},"drift_limit_ratio":0.00333}

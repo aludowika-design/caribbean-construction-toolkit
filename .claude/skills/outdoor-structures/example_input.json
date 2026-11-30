@@ -1,0 +1,3 @@
+{"family":"EC",
+ "beam":{"b_mm":75,"h_mm":225,"L_m":3.5,"w_uls_kN_per_m":1.8,"w_sls_kN_per_m":1.2,"grade":"C24","load_duration":"short","deflection_limit":250},
+ "uplift":{"q_wind_kPa":null,"cp_net":-1.3,"roof_area_m2":16,"n_posts":4,"dead_kPa":0.25,"connection_capacity_kN":null}}

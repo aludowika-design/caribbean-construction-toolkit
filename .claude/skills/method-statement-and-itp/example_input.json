@@ -1,0 +1,14 @@
+{
+  "ms_no": "MS01",
+  "activity": "Slab pour",
+  "project": "Demo",
+  "itp_items": [
+    {
+      "check": "Cover to reinforcement",
+      "criteria": "per drawing",
+      "frequency": "each pour",
+      "point": "H",
+      "record": "checklist"
+    }
+  ]
+}

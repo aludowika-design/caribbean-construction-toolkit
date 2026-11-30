@@ -1,0 +1,147 @@
+{
+  "bars": [
+    {
+      "mark": "B01",
+      "member": "B1 5 m beams (Y)",
+      "d_mm": 20.0,
+      "shape_code": "00",
+      "A_mm": 5300.0,
+      "n_members": 16,
+      "n_bars": 3
+    },
+    {
+      "mark": "B02",
+      "member": "B1 5 m beams (Y) top",
+      "d_mm": 20.0,
+      "shape_code": "11",
+      "A_mm": 5300.0,
+      "B_mm": 300,
+      "n_members": 16,
+      "n_bars": 3
+    },
+    {
+      "mark": "B03",
+      "member": "B1 5 m beams links (shape 21 approx. of closed link)",
+      "d_mm": 10,
+      "shape_code": "21",
+      "A_mm": 400.0,
+      "B_mm": 150.0,
+      "C_mm": 400.0,
+      "n_members": 16,
+      "n_bars": 34
+    },
+    {
+      "mark": "B04",
+      "member": "B2 4 m beams (X), as B1 (not designed)",
+      "d_mm": 20.0,
+      "shape_code": "00",
+      "A_mm": 4300.0,
+      "n_members": 18,
+      "n_bars": 6
+    },
+    {
+      "mark": "B05",
+      "member": "B2 4 m beams links (shape 21 approx.)",
+      "d_mm": 10,
+      "shape_code": "21",
+      "A_mm": 400.0,
+      "B_mm": 150.0,
+      "C_mm": 400.0,
+      "n_members": 18,
+      "n_bars": 27
+    },
+    {
+      "mark": "C01",
+      "member": "C1 column verticals (incl. lap 40d PLACEHOLDER)",
+      "d_mm": 16,
+      "shape_code": "00",
+      "A_mm": 3840.0,
+      "n_members": 24,
+      "n_bars": 6
+    },
+    {
+      "mark": "C02",
+      "member": "C1 column ties H10 @150 (shape 21 approx.)",
+      "d_mm": 10,
+      "shape_code": "21",
+      "A_mm": 200.0,
+      "B_mm": 200.0,
+      "C_mm": 200.0,
+      "n_members": 24,
+      "n_bars": 22
+    },
+    {
+      "mark": "F01",
+      "member": "F1 pad bottom mesh H16 @ 200 each way",
+      "d_mm": 16,
+      "shape_code": "00",
+      "A_mm": 1700.0,
+      "n_members": 12,
+      "n_bars": 18
+    },
+    {
+      "mark": "S01",
+      "member": "S1 slab bottom X (4 m) H12 @200",
+      "d_mm": 12,
+      "shape_code": "00",
+      "A_mm": 4400.0,
+      "n_members": 12,
+      "n_bars": 26
+    },
+    {
+      "mark": "S02",
+      "member": "S1 slab bottom Y (5 m) H12 @200",
+      "d_mm": 12,
+      "shape_code": "00",
+      "A_mm": 5400.0,
+      "n_members": 12,
+      "n_bars": 21
+    },
+    {
+      "mark": "P01",
+      "member": "Pool wall verticals both faces, L-bar into floor",
+      "d_mm": 12,
+      "shape_code": "11",
+      "A_mm": 1750.0,
+      "B_mm": 400,
+      "n_members": 1,
+      "n_bars": 322
+    },
+    {
+      "mark": "P02",
+      "member": "Pool wall horizontals both faces (long)",
+      "d_mm": 12,
+      "shape_code": "00",
+      "A_mm": 8500.0,
+      "n_members": 2,
+      "n_bars": 22
+    },
+    {
+      "mark": "P03",
+      "member": "Pool wall horizontals both faces (short)",
+      "d_mm": 12,
+      "shape_code": "00",
+      "A_mm": 4500.0,
+      "n_members": 2,
+      "n_bars": 22
+    },
+    {
+      "mark": "P04",
+      "member": "Pool floor, 2 layers, long bars",
+      "d_mm": 12,
+      "shape_code": "00",
+      "A_mm": 8350.0,
+      "n_members": 1,
+      "n_bars": 62
+    },
+    {
+      "mark": "P05",
+      "member": "Pool floor, 2 layers, short bars",
+      "d_mm": 12,
+      "shape_code": "00",
+      "A_mm": 4350.0,
+      "n_members": 1,
+      "n_bars": 114
+    }
+  ]
+}

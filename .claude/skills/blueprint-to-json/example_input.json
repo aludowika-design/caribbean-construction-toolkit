@@ -1,0 +1,389 @@
+{
+ "project": "Sample hotel floor (demo)",
+ "stamp": "DRAFT \u2014 must be reviewed and sealed by a licensed professional engineer before construction.",
+ "sheets": [
+  "A-101"
+ ],
+ "uncertain": [],
+ "assumptions": [
+  "Demo geometry, not from a real drawing",
+  "Wall thickness 200 mm external / 100 mm partitions"
+ ],
+ "levels": [
+  {
+   "id": "L1",
+   "name": "Level 1",
+   "elevation_m": 0.0,
+   "height_m": 3.2,
+   "source_sheet": "A-101",
+   "confidence": "high"
+  }
+ ],
+ "grids": [
+  {
+   "id": "G1",
+   "label": "1",
+   "start_m": [
+    0.0,
+    -1.0
+   ],
+   "end_m": [
+    0.0,
+    17.8
+   ],
+   "source_sheet": "A-101",
+   "confidence": "high"
+  },
+  {
+   "id": "G2",
+   "label": "2",
+   "start_m": [
+    4.0,
+    -1.0
+   ],
+   "end_m": [
+    4.0,
+    17.8
+   ],
+   "source_sheet": "A-101",
+   "confidence": "high"
+  },
+  {
+   "id": "G3",
+   "label": "3",
+   "start_m": [
+    8.0,
+    -1.0
+   ],
+   "end_m": [
+    8.0,
+    17.8
+   ],
+   "source_sheet": "A-101",
+   "confidence": "high"
+  }
+ ],
+ "rooms": [
+  {
+   "id": "R101",
+   "name": "Room 101",
+   "polygon_m": [
+    [
+     0.0,
+     0
+    ],
+    [
+     4.0,
+     0
+    ],
+    [
+     4.0,
+     7.5
+    ],
+    [
+     0.0,
+     7.5
+    ]
+   ],
+   "source_sheet": "A-101",
+   "confidence": "high"
+  },
+  {
+   "id": "R151",
+   "name": "Room 151",
+   "polygon_m": [
+    [
+     0.0,
+     9.3
+    ],
+    [
+     4.0,
+     9.3
+    ],
+    [
+     4.0,
+     16.8
+    ],
+    [
+     0.0,
+     16.8
+    ]
+   ],
+   "source_sheet": "A-101",
+   "confidence": "high"
+  },
+  {
+   "id": "R102",
+   "name": "Room 102",
+   "polygon_m": [
+    [
+     4.0,
+     0
+    ],
+    [
+     8.0,
+     0
+    ],
+    [
+     8.0,
+     7.5
+    ],
+    [
+     4.0,
+     7.5
+    ]
+   ],
+   "source_sheet": "A-101",
+   "confidence": "high"
+  },
+  {
+   "id": "R152",
+   "name": "Room 152",
+   "polygon_m": [
+    [
+     4.0,
+     9.3
+    ],
+    [
+     8.0,
+     9.3
+    ],
+    [
+     8.0,
+     16.8
+    ],
+    [
+     4.0,
+     16.8
+    ]
+   ],
+   "source_sheet": "A-101",
+   "confidence": "high"
+  }
+ ],
+ "walls": [
+  {
+   "id": "WX0",
+   "start_m": [
+    0,
+    0
+   ],
+   "end_m": [
+    8.0,
+    0
+   ],
+   "thickness_mm": 200,
+   "height_m": 3.2,
+   "level": "Level 1",
+   "source_sheet": "A-101",
+   "confidence": "high"
+  },
+  {
+   "id": "WX1",
+   "start_m": [
+    8.0,
+    0
+   ],
+   "end_m": [
+    8.0,
+    16.8
+   ],
+   "thickness_mm": 200,
+   "height_m": 3.2,
+   "level": "Level 1",
+   "source_sheet": "A-101",
+   "confidence": "high"
+  },
+  {
+   "id": "WX2",
+   "start_m": [
+    8.0,
+    16.8
+   ],
+   "end_m": [
+    0,
+    16.8
+   ],
+   "thickness_mm": 200,
+   "height_m": 3.2,
+   "level": "Level 1",
+   "source_sheet": "A-101",
+   "confidence": "high"
+  },
+  {
+   "id": "WX3",
+   "start_m": [
+    0,
+    16.8
+   ],
+   "end_m": [
+    0,
+    0
+   ],
+   "thickness_mm": 200,
+   "height_m": 3.2,
+   "level": "Level 1",
+   "source_sheet": "A-101",
+   "confidence": "high"
+  },
+  {
+   "id": "WC1",
+   "start_m": [
+    0,
+    7.5
+   ],
+   "end_m": [
+    8.0,
+    7.5
+   ],
+   "thickness_mm": 100,
+   "height_m": 3.2,
+   "level": "Level 1",
+   "source_sheet": "A-101",
+   "confidence": "high"
+  },
+  {
+   "id": "WC2",
+   "start_m": [
+    0,
+    9.3
+   ],
+   "end_m": [
+    8.0,
+    9.3
+   ],
+   "thickness_mm": 100,
+   "height_m": 3.2,
+   "level": "Level 1",
+   "source_sheet": "A-101",
+   "confidence": "high"
+  },
+  {
+   "id": "WP1S",
+   "start_m": [
+    4.0,
+    0
+   ],
+   "end_m": [
+    4.0,
+    7.5
+   ],
+   "thickness_mm": 100,
+   "height_m": 3.2,
+   "level": "Level 1",
+   "source_sheet": "A-101",
+   "confidence": "high"
+  },
+  {
+   "id": "WP1N",
+   "start_m": [
+    4.0,
+    9.3
+   ],
+   "end_m": [
+    4.0,
+    16.8
+   ],
+   "thickness_mm": 100,
+   "height_m": 3.2,
+   "level": "Level 1",
+   "source_sheet": "A-101",
+   "confidence": "high"
+  }
+ ],
+ "openings": [
+  {
+   "id": "D101",
+   "type": "door",
+   "wall_id": "WC1",
+   "offset_m": 0.5,
+   "width_m": 0.9,
+   "height_m": 2.1,
+   "source_sheet": "A-101",
+   "confidence": "medium"
+  },
+  {
+   "id": "D151",
+   "type": "door",
+   "wall_id": "WC2",
+   "offset_m": 0.5,
+   "width_m": 0.9,
+   "height_m": 2.1,
+   "source_sheet": "A-101",
+   "confidence": "medium"
+  },
+  {
+   "id": "D102",
+   "type": "door",
+   "wall_id": "WC1",
+   "offset_m": 4.5,
+   "width_m": 0.9,
+   "height_m": 2.1,
+   "source_sheet": "A-101",
+   "confidence": "medium"
+  },
+  {
+   "id": "D152",
+   "type": "door",
+   "wall_id": "WC2",
+   "offset_m": 4.5,
+   "width_m": 0.9,
+   "height_m": 2.1,
+   "source_sheet": "A-101",
+   "confidence": "medium"
+  }
+ ],
+ "dimensions": [
+  {
+   "id": "DIM1",
+   "value_m": 8.0,
+   "start_m": [
+    0,
+    -0.5
+   ],
+   "end_m": [
+    8.0,
+    -0.5
+   ],
+   "source_sheet": "A-101",
+   "confidence": "high"
+  }
+ ],
+ "notes": [
+  {
+   "id": "N1",
+   "text": "Typical guest room floor",
+   "source_sheet": "A-101",
+   "confidence": "high"
+  }
+ ],
+ "columns": [],
+ "beams": [],
+ "slabs": [
+  {
+   "id": "S1",
+   "polygon_m": [
+    [
+     0,
+     0
+    ],
+    [
+     8.0,
+     0
+    ],
+    [
+     8.0,
+     16.8
+    ],
+    [
+     0,
+     16.8
+    ]
+   ],
+   "thickness_mm": 200,
+   "level": "Level 1",
+   "source_sheet": "A-101",
+   "confidence": "high"
+  }
+ ]
+}

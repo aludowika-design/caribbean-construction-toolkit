@@ -1,0 +1,8 @@
+{
+  "family": "US",
+  "q_kPa": 1.7092,
+  "c_net": -1.08,
+  "area_m2": 120.0,
+  "gk_kPa": 5.85,
+  "_note": "Whole roof slab, MWFRS Cp -0.9 minus GCpi +0.18 (placeholders); q from wind_roof_cc (PLACEHOLDER \u2014 demo only, not site data)."
+}

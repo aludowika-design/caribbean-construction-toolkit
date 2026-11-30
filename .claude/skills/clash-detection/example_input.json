@@ -1,0 +1,361 @@
+{
+  "stamp": "DRAFT \u2014 must be reviewed and sealed by a licensed professional engineer before construction.",
+  "assumptions": [
+    "Geometry simplified to axis-aligned boxes; walls/beams must be orthogonal to x or y.",
+    "MEP routes are orthogonal (x first, then y) at a constant elevation; no fittings modelled.",
+    "Duct/tray size_mm = [width, height]; pipe size_mm = outside diameter (modelled as square box).",
+    "Elevation of MEP = centreline height above the level's finished floor.",
+    "Demo geometry, not from a real drawing",
+    "Wall thickness 200 mm external / 100 mm partitions"
+  ],
+  "elements": [
+    {
+      "id": "WX0",
+      "ifc_class": "IfcWall",
+      "kind": "structure",
+      "system": "structure",
+      "size_mm": [
+        200
+      ],
+      "min_m": [
+        0,
+        -0.1,
+        0.0
+      ],
+      "max_m": [
+        8.0,
+        0.1,
+        3.2
+      ]
+    },
+    {
+      "id": "WX1",
+      "ifc_class": "IfcWall",
+      "kind": "structure",
+      "system": "structure",
+      "size_mm": [
+        200
+      ],
+      "min_m": [
+        7.9,
+        0,
+        0.0
+      ],
+      "max_m": [
+        8.1,
+        16.8,
+        3.2
+      ]
+    },
+    {
+      "id": "WX2",
+      "ifc_class": "IfcWall",
+      "kind": "structure",
+      "system": "structure",
+      "size_mm": [
+        200
+      ],
+      "min_m": [
+        0,
+        16.7,
+        0.0
+      ],
+      "max_m": [
+        8.0,
+        16.9,
+        3.2
+      ]
+    },
+    {
+      "id": "WX3",
+      "ifc_class": "IfcWall",
+      "kind": "structure",
+      "system": "structure",
+      "size_mm": [
+        200
+      ],
+      "min_m": [
+        -0.1,
+        0,
+        0.0
+      ],
+      "max_m": [
+        0.1,
+        16.8,
+        3.2
+      ]
+    },
+    {
+      "id": "WC1",
+      "ifc_class": "IfcWall",
+      "kind": "structure",
+      "system": "structure",
+      "size_mm": [
+        100
+      ],
+      "min_m": [
+        0,
+        7.45,
+        0.0
+      ],
+      "max_m": [
+        8.0,
+        7.55,
+        3.2
+      ]
+    },
+    {
+      "id": "WC2",
+      "ifc_class": "IfcWall",
+      "kind": "structure",
+      "system": "structure",
+      "size_mm": [
+        100
+      ],
+      "min_m": [
+        0,
+        9.25,
+        0.0
+      ],
+      "max_m": [
+        8.0,
+        9.35,
+        3.2
+      ]
+    },
+    {
+      "id": "WP1S",
+      "ifc_class": "IfcWall",
+      "kind": "structure",
+      "system": "structure",
+      "size_mm": [
+        100
+      ],
+      "min_m": [
+        3.95,
+        0,
+        0.0
+      ],
+      "max_m": [
+        4.05,
+        7.5,
+        3.2
+      ]
+    },
+    {
+      "id": "WP1N",
+      "ifc_class": "IfcWall",
+      "kind": "structure",
+      "system": "structure",
+      "size_mm": [
+        100
+      ],
+      "min_m": [
+        3.95,
+        9.3,
+        0.0
+      ],
+      "max_m": [
+        4.05,
+        16.8,
+        3.2
+      ]
+    },
+    {
+      "id": "S1",
+      "ifc_class": "IfcSlab",
+      "kind": "structure",
+      "system": "structure",
+      "size_mm": [
+        200
+      ],
+      "min_m": [
+        0,
+        0,
+        -0.2
+      ],
+      "max_m": [
+        8.0,
+        16.8,
+        0.0
+      ]
+    },
+    {
+      "id": "SA-1-r1-l0-s1",
+      "ifc_class": "IfcDuctSegment",
+      "kind": "duct",
+      "system": "SA-1",
+      "size_mm": [
+        600,
+        300
+      ],
+      "min_m": [
+        0,
+        8.1,
+        2.65
+      ],
+      "max_m": [
+        8,
+        8.7,
+        2.95
+      ],
+      "elevation_m": 2.8
+    },
+    {
+      "id": "CW-1-r1-l0-s1",
+      "ifc_class": "IfcPipeSegment",
+      "kind": "pipe",
+      "system": "CW-1",
+      "size_mm": 50,
+      "min_m": [
+        0,
+        8.025,
+        2.375
+      ],
+      "max_m": [
+        8,
+        8.075,
+        2.425
+      ],
+      "elevation_m": 2.4
+    },
+    {
+      "id": "CW-1-r2-l0-s1",
+      "ifc_class": "IfcPipeSegment",
+      "kind": "pipe",
+      "system": "CW-1",
+      "size_mm": 50,
+      "min_m": [
+        0,
+        8.325,
+        2.375
+      ],
+      "max_m": [
+        8,
+        8.375,
+        2.425
+      ],
+      "elevation_m": 2.4
+    },
+    {
+      "id": "SPK-1-H1-1",
+      "ifc_class": "IfcFlowTerminal",
+      "kind": "sprinkler",
+      "system": "SPK-1",
+      "size_mm": [
+        50.0
+      ],
+      "min_m": [
+        1.308333,
+        1.85,
+        2.975
+      ],
+      "max_m": [
+        1.358333,
+        1.9,
+        3.025
+      ],
+      "elevation_m": 3.0
+    },
+    {
+      "id": "SPK-1-H1-2",
+      "ifc_class": "IfcFlowTerminal",
+      "kind": "sprinkler",
+      "system": "SPK-1",
+      "size_mm": [
+        50.0
+      ],
+      "min_m": [
+        1.308333,
+        5.6,
+        2.975
+      ],
+      "max_m": [
+        1.358333,
+        5.65,
+        3.025
+      ],
+      "elevation_m": 3.0
+    },
+    {
+      "id": "SPK-1-H2-1",
+      "ifc_class": "IfcFlowTerminal",
+      "kind": "sprinkler",
+      "system": "SPK-1",
+      "size_mm": [
+        50.0
+      ],
+      "min_m": [
+        3.975,
+        1.85,
+        2.975
+      ],
+      "max_m": [
+        4.025,
+        1.9,
+        3.025
+      ],
+      "elevation_m": 3.0
+    },
+    {
+      "id": "SPK-1-H2-2",
+      "ifc_class": "IfcFlowTerminal",
+      "kind": "sprinkler",
+      "system": "SPK-1",
+      "size_mm": [
+        50.0
+      ],
+      "min_m": [
+        3.975,
+        5.6,
+        2.975
+      ],
+      "max_m": [
+        4.025,
+        5.65,
+        3.025
+      ],
+      "elevation_m": 3.0
+    },
+    {
+      "id": "SPK-1-H3-1",
+      "ifc_class": "IfcFlowTerminal",
+      "kind": "sprinkler",
+      "system": "SPK-1",
+      "size_mm": [
+        50.0
+      ],
+      "min_m": [
+        6.641667,
+        1.85,
+        2.975
+      ],
+      "max_m": [
+        6.691667,
+        1.9,
+        3.025
+      ],
+      "elevation_m": 3.0
+    },
+    {
+      "id": "SPK-1-H3-2",
+      "ifc_class": "IfcFlowTerminal",
+      "kind": "sprinkler",
+      "system": "SPK-1",
+      "size_mm": [
+        50.0
+      ],
+      "min_m": [
+        6.641667,
+        5.6,
+        2.975
+      ],
+      "max_m": [
+        6.691667,
+        5.65,
+        3.025
+      ],
+      "elevation_m": 3.0
+    }
+  ]
+}

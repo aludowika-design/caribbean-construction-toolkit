@@ -1,0 +1,20 @@
+{
+  "id": "pool_shell",
+  "family": "US",
+  "H_wall_m": 1.5,
+  "t_wall_mm": 250.0,
+  "t_floor_mm": 250.0,
+  "pool_length_m": 8.0,
+  "pool_width_m": 4.0,
+  "fc_MPa": 28.0,
+  "fy_MPa": 420.0,
+  "bar_dia_mm": 12,
+  "bar_spacing_mm": 150,
+  "exposure": "weather_bar_le_16",
+  "cover_mm": 50.0,
+  "soil_unit_weight_kN_per_m3": 18.0,
+  "soil_Ka": 0.33,
+  "groundwater_depth_below_ground_m": 1.0,
+  "flotation_FS": 1.25,
+  "_source": "Groundwater 1.0 m and cover 50.0 mm = PLACEHOLDER \u2014 demo only, not site data; soil unit weight 18.0 and Ka 0.33 = ADDITIONAL PLACEHOLDER (not in brief, added for demo) \u2014 demo only, not site data."
+}

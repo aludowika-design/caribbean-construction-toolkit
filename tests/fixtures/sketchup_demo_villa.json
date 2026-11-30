@@ -1,0 +1,64 @@
+{
+  "spec_version": 1,
+  "name": "demo_villa",
+  "description": "DEMO ONLY - generic 2-storey villa block used to test the Toolkit SketchUp bridge. Not a real project.",
+  "units": "m",
+  "materials": {
+    "concrete":    {"rgb": [190, 190, 185]},
+    "render":      {"rgb": [236, 230, 218]},
+    "glass":       {"rgb": [150, 200, 225], "alpha": 0.35},
+    "timber":      {"rgb": [150, 105, 65]},
+    "membrane":    {"rgb": [90, 92, 95]},
+    "pool_shell":  {"rgb": [225, 235, 240]},
+    "water":       {"rgb": [60, 170, 210], "alpha": 0.6}
+  },
+  "objects": [
+    {"type": "group", "name": "villa_block", "objects": [
+      {"type": "slab", "name": "ground_slab", "layer": "STRUCTURE", "material": "concrete",
+       "footprint": [[0, 0], [17.0, 0], [17.0, 21.75], [0, 21.75]], "z0": -0.3, "thickness": 0.3},
+      {"type": "wall", "name": "ground_floor_walls", "layer": "WALLS", "material": "render",
+       "path": [[0.125, 0.125], [16.875, 0.125], [16.875, 21.625], [0.125, 21.625], [0.125, 0.125]],
+       "thickness": 0.25, "height": 3.0, "z0": 0.0,
+       "openings": [
+         {"kind": "door", "segment": 0, "offset": 1.0, "width": 1.1, "height": 2.4},
+         {"kind": "window", "segment": 0, "offset": 3.0, "width": 10.5, "height": 2.6, "sill": 0.0, "glass": "glass"},
+         {"kind": "window", "segment": 1, "offset": 4.0, "width": 2.4, "height": 1.4, "sill": 0.9, "glass": "glass"},
+         {"kind": "window", "segment": 1, "offset": 12.0, "width": 2.4, "height": 1.4, "sill": 0.9, "glass": "glass"},
+         {"kind": "window", "segment": 3, "offset": 5.0, "width": 2.0, "height": 1.4, "sill": 0.9, "glass": "glass"}
+       ]},
+      {"type": "slab", "name": "first_floor_slab", "layer": "STRUCTURE", "material": "concrete",
+       "footprint": [[0, 0], [17.0, 0], [17.0, 21.75], [0, 21.75]], "z0": 3.0, "thickness": 0.25},
+      {"type": "wall", "name": "first_floor_walls", "layer": "WALLS", "material": "render",
+       "path": [[0.125, 0.125], [16.875, 0.125], [16.875, 21.625], [0.125, 21.625], [0.125, 0.125]],
+       "thickness": 0.25, "height": 3.0, "z0": 3.25,
+       "openings": [
+         {"kind": "window", "segment": 0, "offset": 3.0, "width": 10.5, "height": 2.4, "sill": 0.3, "glass": "glass"},
+         {"kind": "window", "segment": 1, "offset": 4.0, "width": 2.4, "height": 1.4, "sill": 0.9, "glass": "glass"},
+         {"kind": "window", "segment": 1, "offset": 12.0, "width": 2.4, "height": 1.4, "sill": 0.9, "glass": "glass"},
+         {"kind": "window", "segment": 3, "offset": 5.0, "width": 2.0, "height": 1.4, "sill": 0.9, "glass": "glass"}
+       ]},
+      {"type": "box", "name": "facade_timber_fin_1", "layer": "FACADE", "material": "timber",
+       "origin": [2.5, -0.6, 3.25], "size": [0.1, 0.6, 3.0]},
+      {"type": "roof", "name": "flat_roof", "kind": "flat", "layer": "ROOF", "material": "membrane",
+       "footprint": [[0, 0], [17.0, 0], [17.0, 21.75], [0, 21.75]], "z0": 6.25, "thickness": 0.25,
+       "parapet": {"height": 0.6, "thickness": 0.2, "material": "render"}}
+    ]},
+    {"type": "pool", "name": "pool", "layer": "POOL", "material": "pool_shell", "water_material": "water",
+     "origin": [4.55, -6.0], "size": [7.9, 2.3], "depth": 1.5, "z0": 0.0},
+    {"type": "group", "name": "carport", "layer": "CARPORT", "material": "concrete", "objects": [
+      {"type": "slab", "name": "carport_pad", "footprint": [[19, 2], [25, 2], [25, 8], [19, 8]], "z0": -0.15, "thickness": 0.15},
+      {"type": "box", "name": "post_1", "origin": [19.0, 2.0, 0.0], "size": [0.2, 0.2, 2.8], "material": "timber"},
+      {"type": "box", "name": "post_2", "origin": [24.8, 2.0, 0.0], "size": [0.2, 0.2, 2.8], "material": "timber"},
+      {"type": "box", "name": "post_3", "origin": [19.0, 7.8, 0.0], "size": [0.2, 0.2, 2.8], "material": "timber"},
+      {"type": "box", "name": "post_4", "origin": [24.8, 7.8, 0.0], "size": [0.2, 0.2, 2.8], "material": "timber"},
+      {"type": "roof", "name": "carport_roof", "kind": "flat", "material": "membrane",
+       "footprint": [[19, 2], [25, 2], [25, 8], [19, 8]], "z0": 2.8, "thickness": 0.15}
+    ]},
+    {"type": "text", "name": "label_demo", "layer": "ANNOTATION", "text": "DEMO villa 17.00 x 21.75 m - not a real project", "point": [0, -9, 0]}
+  ],
+  "scenes": [
+    {"name": "SE_aerial", "eye": [42, -32, 24], "target": [11, 8, 3]},
+    {"name": "South_facade", "eye": [8.5, -34, 3.5], "target": [8.5, 0, 3.5]}
+  ],
+  "export": {"png": true, "dae": true, "width": 1920, "height": 1080}
+}

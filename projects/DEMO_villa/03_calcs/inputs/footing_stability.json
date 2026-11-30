@@ -1,0 +1,12 @@
+{
+  "family": "US",
+  "B_m": 1.85,
+  "L_m": 1.85,
+  "G_kN": 201.77,
+  "uplift_W_kN": 26.89,
+  "H_W_kN": 12.86,
+  "M_W_kNm": 24.24,
+  "mu_base": 0.5,
+  "lever_H_m": 0.5,
+  "q_allow_kPa": 150.0
+}

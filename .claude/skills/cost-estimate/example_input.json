@@ -1,0 +1,7 @@
+{
+  "boq_xlsx": "<project>/06_boq/boq_takeoff.xlsx",
+  "contingency_pct": 10,
+  "overhead_pct": 8,
+  "profit_pct": 5,
+  "n_periods": 12
+}

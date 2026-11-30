@@ -1,0 +1,127 @@
+{
+  "elements": [
+    {
+      "id": "F1 pad footings",
+      "kind": "footing",
+      "L_m": 1.85,
+      "B_m": 1.85,
+      "H_m": 0.5,
+      "count": 12,
+      "rebar_kg_per_m3": 80
+    },
+    {
+      "id": "GB tie/grade beams 250x500 (kind 'footing' = side formwork only)",
+      "kind": "footing",
+      "L_m": 76.0,
+      "B_m": 0.25,
+      "H_m": 0.5,
+      "count": 1,
+      "rebar_kg_per_m3": 150
+    },
+    {
+      "id": "SOG slab-on-grade 150 (kind 'footing' = edge formwork only)",
+      "kind": "footing",
+      "L_m": 12.0,
+      "B_m": 10.0,
+      "H_m": 0.15,
+      "count": 1,
+      "rebar_kg_per_m3": 19.74
+    },
+    {
+      "id": "C1 column stubs footing->grade",
+      "kind": "column",
+      "L_m": 0.3,
+      "B_m": 0.3,
+      "H_m": 0.5,
+      "count": 12,
+      "rebar_kg_per_m3": 150
+    },
+    {
+      "id": "C1 columns GF+FF",
+      "kind": "column",
+      "L_m": 0.3,
+      "B_m": 0.3,
+      "H_m": 3.2,
+      "count": 24,
+      "rebar_kg_per_m3": 150
+    },
+    {
+      "id": "B1 beam stems below slab, L1 + roof",
+      "kind": "beam",
+      "L_m": 76.0,
+      "B_m": 0.25,
+      "H_m": 0.35,
+      "count": 2,
+      "rebar_kg_per_m3": 150
+    },
+    {
+      "id": "S1 suspended slabs L1 + roof 150",
+      "kind": "slab",
+      "L_m": 12.0,
+      "B_m": 10.0,
+      "H_m": 0.15,
+      "count": 2,
+      "rebar_kg_per_m3": 100
+    },
+    {
+      "id": "PW1 pool long walls",
+      "kind": "wall",
+      "L_m": 8.5,
+      "B_m": 0.25,
+      "H_m": 1.5,
+      "count": 2,
+      "rebar_kg_per_m3": 120
+    },
+    {
+      "id": "PW2 pool short walls",
+      "kind": "wall",
+      "L_m": 4.0,
+      "B_m": 0.25,
+      "H_m": 1.5,
+      "count": 2,
+      "rebar_kg_per_m3": 120
+    },
+    {
+      "id": "PF pool floor (kind 'footing' = edge formwork only)",
+      "kind": "footing",
+      "L_m": 8.5,
+      "B_m": 4.5,
+      "H_m": 0.25,
+      "count": 1,
+      "rebar_kg_per_m3": 120
+    },
+    {
+      "id": "BW 200 block infill, perimeter, 2 storeys (openings NOT deducted)",
+      "kind": "blockwork",
+      "L_m": 44.0,
+      "H_m": 2.7,
+      "openings_m2": 0.0,
+      "count": 2
+    },
+    {
+      "id": "E1 pad excavations",
+      "kind": "excavation",
+      "L_m": 2.45,
+      "B_m": 2.45,
+      "D_m": 1.0,
+      "bulking": null,
+      "count": 12
+    },
+    {
+      "id": "E2 pool excavation",
+      "kind": "excavation",
+      "L_m": 9.5,
+      "B_m": 5.5,
+      "D_m": 1.8,
+      "bulking": null,
+      "count": 1
+    }
+  ],
+  "codes": {
+    "concrete_m3": "SMP-R31.00",
+    "rebar_kg": "SMP-31.02",
+    "formwork_m2": "SMP-31.03",
+    "blockwork_m2": "SMP-32.03",
+    "excavation_m3": "SMP-30.01"
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "title": "RC beam design",
+  "family": "US",
+  "inputs": {
+    "id": "rc_beam_B1",
+    "family": "US",
+    "b_mm": 250.0,
+    "h_mm": 500.0,
+    "fc_MPa": 28.0,
+    "fy_MPa": 420.0,
+    "M_Ed_kNm": 124.91,
+    "V_Ed_kN": 132.83,
+    "bar_dia_mm": 20.0,
+    "n_bars": 3,
+    "exposure": "weather_bar_ge_19",
+    "cover_mm": 50.0,
+    "link_dia_mm": 10.0,
+    "Asw_mm2": 157.1,
+    "s_mm": 150,
+    "bar_spacing_mm": 55.0,
+    "_source": "Mu from BAB1 / 1.2D+1.0W+L+0.5Lr; Vu from BAB1 / 1.2D+1.6L+0.5Lr (frame_analysis.json, member abs max incl. centreline values - conservative). Cover 50.0 mm = PLACEHOLDER \u2014 demo only, not site data (marine C2); engine has no 'C2' key for US, so ACI condition 'weather_bar_ge_19' (50 mm) with cover override is used."
+  },
+  "assumptions": [
+    "ACI specified cover for 'weather_bar_ge_19' = 50 mm",
+    "Actions M_Ed_kNm / V_Ed_kN are factored ULS values supplied by user",
+    "SITE DATA (PLACEHOLDER \u2014 demo only, not site data): island Example Island (demo); basic wind speed 60 m/s (\u2248134 mph), risk category II, exposure C; seismic Ss 0.30 g / S1 0.10 g, site class D; allowable bearing 150 kPa; groundwater 1.0 m below grade; marine exposure ACI C2, cover 50 mm. f'c 28 MPa, fy 420 MPa.",
+    "ADDITIONAL PLACEHOLDERS added for the demo, not in the brief (PLACEHOLDER \u2014 demo only, not site data): soil unit weight 18 kN/m3, Ka 0.33, base friction 0.5, block wall 2.5 kPa, column k = 1.2, drift limit H/400, wind Cp/GCp coefficients, lap 40d, excavation working space 0.3 m; geometry and member sizes are demo trial sizes.",
+    "Input assembly (tributary loads, unit conversions, governing-force selection) by projects/DEMO_villa/03_calcs/inputs/build_inputs.py; all design checks by engine/*.py."
+  ],
+  "steps": [
+    "d = h - c - phi_link - phi/2 = 430 mm; As,prov = 942 mm2",
+    "a = 67 mm, c = 78 mm, eps_t = 0.0135, phi = 0.90, phiMn = 141.3 kNm",
+    "Vc = 96.7 kN, Vs = 189.1 kN, phiVn = 214.4 kN",
+    "ACI crack control: fs=2/3 fy=280 MPa, cc=60 mm, s_max=230 mm"
+  ],
+  "checks": [
+    {
+      "name": "Flexure Mu / phiMn",
+      "demand": 124.91,
+      "capacity": 141.33984891346103,
+      "unit": "kNm",
+      "clause": "clause to be verified",
+      "utilization": 0.884,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Tension-controlled 0.005 / eps_t",
+      "demand": 0.005,
+      "capacity": 0.013481820648358197,
+      "unit": "-",
+      "clause": "clause to be verified",
+      "utilization": 0.371,
+      "verdict": "PASS"
+    },
+    {
+      "name": "As,min / As,prov",
+      "demand": 358.3333333333333,
+      "capacity": 942.4777960769379,
+      "unit": "mm2",
+      "clause": "clause to be verified",
+      "utilization": 0.38,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Shear Vu / phiVn",
+      "demand": 132.83,
+      "capacity": 214.3879578145581,
+      "unit": "kN",
+      "clause": "clause to be verified",
+      "utilization": 0.62,
+      "verdict": "PASS"
+    },
+    {
+      "name": "Bar spacing (crack control)",
+      "demand": 55.0,
+      "capacity": 230.0,
+      "unit": "mm",
+      "clause": "clause to be verified",
+      "utilization": 0.239,
+      "verdict": "PASS"
+    }
+  ],
+  "outputs": {
+    "phiMn_kNm": 141.3,
+    "Vc_kN": 96.702,
+    "Vs_kN": 189.148,
+    "Vs_max_kN": 375.432,
+    "phi": 0.75,
+    "phiVn_kN": 214.388,
+    "s_max_mm": 230.0,
+    "d_mm": 430,
+    "cover_mm": 50.0,
+    "As_prov_mm2": 942
+  },
+  "required_inputs": [],
+  "stamp": "DRAFT \u2014 must be reviewed and sealed by a licensed professional engineer before construction.",
+  "verdict": "PASS"
+}

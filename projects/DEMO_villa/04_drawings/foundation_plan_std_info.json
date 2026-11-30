@@ -1,0 +1,12 @@
+{
+ "sheet": "A3",
+ "scale": 100.0,
+ "origin": [
+  -5100.0,
+  -10062.5
+ ],
+ "w_mm": 42000.0,
+ "h_mm": 29700.0,
+ "dimstyle": "DIM_MM_100",
+ "assumptions_shown": true
+}

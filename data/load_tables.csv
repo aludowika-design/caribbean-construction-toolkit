@@ -1,0 +1,17 @@
+category,description,value_kPa,family,status
+imposed,Residential floors (dwellings),2.0,EC,typical/placeholder - confirm with National Annex
+imposed,Residential floors (dwellings),1.92,US,typical/placeholder - confirm with ASCE 7 table
+imposed,Offices,3.0,EC,typical/placeholder - confirm with National Annex
+imposed,Offices,2.4,US,typical/placeholder - confirm with ASCE 7 table
+imposed,Retail areas,5.0,EC,typical/placeholder - confirm with National Annex
+imposed,Retail first floor,4.79,US,typical/placeholder - confirm with ASCE 7 table
+imposed,Roof not accessible (maintenance only),0.4,EC,typical/placeholder
+imposed,Ordinary flat roof,0.96,US,typical/placeholder
+imposed,Corridors and stairs,3.0,EC,typical/placeholder
+imposed,Corridors above first floor,3.83,US,typical/placeholder
+dead,RC slab per 100 mm thickness (25 kN/m3),2.5,ANY,typical/placeholder
+dead,Screed 50 mm,1.1,ANY,typical/placeholder
+dead,Floor tiles incl. bedding,0.8,ANY,typical/placeholder
+dead,Ceiling and services allowance,0.5,ANY,typical/placeholder
+dead,Lightweight partitions allowance,1.0,ANY,typical/placeholder
+dead,Roof waterproofing and insulation,0.5,ANY,typical/placeholder

@@ -1,0 +1,1 @@
+{"family":"US","area_m2":40,"t_out_C":32,"t_in_C":24,"w_out_kg_kg":0.019,"w_in_kg_kg":0.0105,"walls":[{"A_m2":30,"U_W_m2K":0.6,"CLTD_K":12}],"roof":{"A_m2":40,"U_W_m2K":0.4,"CLTD_K":25},"glass":[{"A_m2":6,"U_W_m2K":5.7,"SC":0.6,"SHGF_W_m2":500,"CLF":0.6}],"people":4,"lighting_W_m2":10,"equipment_W_m2":15,"vent_Ls":40}

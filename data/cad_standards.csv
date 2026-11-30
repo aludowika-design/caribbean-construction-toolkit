@@ -1,0 +1,69 @@
+kind,name,discipline,aci,linetype,lineweight_mm,font,height_1_100_mm,text_style,dim_scale,dim_text_mm,arrow,arrow_mm,units,decimals,sheet_w_mm,sheet_h_mm,margin_left_mm,margin_other_mm,description,basis
+layer,A-WALL,A,7,CONTINUOUS,0.50,,,,,,,,,,,,,,Architecture: walls,typical value — confirm
+layer,A-DOOR,A,4,CONTINUOUS,0.25,,,,,,,,,,,,,,Architecture: doors and swings,typical value — confirm
+layer,A-GLAZ,A,5,CONTINUOUS,0.25,,,,,,,,,,,,,,Architecture: windows and glazing,typical value — confirm
+layer,A-FLOR,A,8,CONTINUOUS,0.18,,,,,,,,,,,,,,Architecture: floor finishes and patterns,typical value — confirm
+layer,A-FURN,A,8,CONTINUOUS,0.18,,,,,,,,,,,,,,Architecture: furniture,typical value — confirm
+layer,A-ROOF,A,6,CONTINUOUS,0.35,,,,,,,,,,,,,,Architecture: roof outline,typical value — confirm
+layer,A-ANNO-TEXT,A,7,CONTINUOUS,0.18,,,,,,,,,,,,,,Architecture: text and room names,typical value — confirm
+layer,A-ANNO-DIMS,A,3,CONTINUOUS,0.18,,,,,,,,,,,,,,Architecture: dimensions,typical value — confirm
+layer,A-ANNO-SYMB,A,7,CONTINUOUS,0.18,,,,,,,,,,,,,,Architecture: symbols and tags,typical value — confirm
+layer,S-GRID,S,1,CENTER,0.18,,,,,,,,,,,,,,Structure: structural grid lines,typical value — confirm
+layer,S-FOOT,S,5,CONTINUOUS,0.50,,,,,,,,,,,,,,Structure: footings (NCS uses S-FNDN for foundations; S-FOOT per owner brief),typical value — confirm
+layer,S-GRBM,S,30,DASHED,0.35,,,,,,,,,,,,,,Structure: grade and tie beams,typical value — confirm
+layer,S-COLS,S,7,CONTINUOUS,0.50,,,,,,,,,,,,,,Structure: columns,typical value — confirm
+layer,S-BEAM,S,140,CONTINUOUS,0.35,,,,,,,,,,,,,,Structure: beams,typical value — confirm
+layer,S-SLAB,S,8,CONTINUOUS,0.25,,,,,,,,,,,,,,Structure: slabs,typical value — confirm
+layer,S-WALL,S,7,CONTINUOUS,0.50,,,,,,,,,,,,,,Structure: structural walls,typical value — confirm
+layer,S-REBR,S,6,CONTINUOUS,0.25,,,,,,,,,,,,,,Structure: reinforcement,typical value — confirm
+layer,S-ANNO-DIMS,S,3,CONTINUOUS,0.18,,,,,,,,,,,,,,Structure: dimensions,typical value — confirm
+layer,S-ANNO-TEXT,S,7,CONTINUOUS,0.18,,,,,,,,,,,,,,Structure: text,typical value — confirm
+layer,S-ANNO-TAGS,S,7,CONTINUOUS,0.18,,,,,,,,,,,,,,Structure: member marks and block attributes,typical value — confirm
+layer,S-ANNO-NOTE,S,7,CONTINUOUS,0.18,,,,,,,,,,,,,,Structure: general notes,typical value — confirm
+layer,S-ANNO-LEGN,S,7,CONTINUOUS,0.18,,,,,,,,,,,,,,Structure: legend,typical value — confirm
+layer,S-ANNO-TABL,S,7,CONTINUOUS,0.18,,,,,,,,,,,,,,Structure: schedule tables,typical value — confirm
+layer,M-HVAC,M,1,CONTINUOUS,0.35,,,,,,,,,,,,,,Mechanical: HVAC general,typical value — confirm
+layer,M-HVAC-DUCT,M,4,CONTINUOUS,0.35,,,,,,,,,,,,,,Mechanical: ducts,typical value — confirm
+layer,M-HVAC-EQPM,M,5,CONTINUOUS,0.50,,,,,,,,,,,,,,Mechanical: equipment,typical value — confirm
+layer,M-ANNO-TEXT,M,7,CONTINUOUS,0.18,,,,,,,,,,,,,,Mechanical: text,typical value — confirm
+layer,M-ANNO-DIMS,M,3,CONTINUOUS,0.18,,,,,,,,,,,,,,Mechanical: dimensions,typical value — confirm
+layer,E-POWR,E,1,CONTINUOUS,0.25,,,,,,,,,,,,,,Electrical: power,typical value — confirm
+layer,E-LITE,E,40,CONTINUOUS,0.25,,,,,,,,,,,,,,Electrical: lighting,typical value — confirm
+layer,E-FIRE,E,6,CONTINUOUS,0.25,,,,,,,,,,,,,,Electrical: fire alarm,typical value — confirm
+layer,E-TRAY,E,150,CONTINUOUS,0.35,,,,,,,,,,,,,,Electrical: cable trays and conduits,typical value — confirm
+layer,E-ANNO-TEXT,E,7,CONTINUOUS,0.18,,,,,,,,,,,,,,Electrical: text,typical value — confirm
+layer,P-DOMW,P,5,CONTINUOUS,0.35,,,,,,,,,,,,,,Plumbing: domestic water,typical value — confirm
+layer,P-SANR,P,30,DASHED,0.35,,,,,,,,,,,,,,Plumbing: sanitary and vent,typical value — confirm
+layer,P-STRM,P,3,DASHED,0.35,,,,,,,,,,,,,,Plumbing: storm drainage,typical value — confirm
+layer,P-FIXT,P,7,CONTINUOUS,0.25,,,,,,,,,,,,,,Plumbing: fixtures,typical value — confirm
+layer,P-ANNO-TEXT,P,7,CONTINUOUS,0.18,,,,,,,,,,,,,,Plumbing: text,typical value — confirm
+layer,FP-SPRK,FP,1,CONTINUOUS,0.25,,,,,,,,,,,,,,Fire protection: sprinkler heads,typical value — confirm
+layer,FP-PIPE,FP,1,CONTINUOUS,0.50,,,,,,,,,,,,,,Fire protection: sprinkler pipework,typical value — confirm
+layer,FP-STPI,FP,6,CONTINUOUS,0.50,,,,,,,,,,,,,,Fire protection: standpipe,typical value — confirm
+layer,FP-ANNO-TEXT,FP,7,CONTINUOUS,0.18,,,,,,,,,,,,,,Fire protection: text,typical value — confirm
+layer,C-PROP,C,6,PHANTOM,0.35,,,,,,,,,,,,,,Civil: property lines,typical value — confirm
+layer,C-TOPO,C,8,CONTINUOUS,0.18,,,,,,,,,,,,,,Civil: contours and topography,typical value — confirm
+layer,C-ROAD,C,7,CONTINUOUS,0.35,,,,,,,,,,,,,,Civil: roads and paving,typical value — confirm
+layer,C-STRM,C,3,DASHED,0.35,,,,,,,,,,,,,,Civil: storm drainage,typical value — confirm
+layer,C-ANNO-TEXT,C,7,CONTINUOUS,0.18,,,,,,,,,,,,,,Civil: text,typical value — confirm
+layer,G-GRID,G,1,CENTER,0.18,,,,,,,,,,,,,,General: grid lines (non-structural sheets),typical value — confirm
+layer,G-ANNO-TEXT,G,7,CONTINUOUS,0.18,,,,,,,,,,,,,,General: text,typical value — confirm
+layer,G-ANNO-DIMS,G,3,CONTINUOUS,0.18,,,,,,,,,,,,,,General: dimensions,typical value — confirm
+layer,G-ANNO-SYMB,G,7,CONTINUOUS,0.18,,,,,,,,,,,,,,General: symbols and bubbles,typical value — confirm
+layer,G-ANNO-NOTE,G,7,CONTINUOUS,0.18,,,,,,,,,,,,,,General: notes,typical value — confirm
+layer,G-ANNO-LEGN,G,7,CONTINUOUS,0.18,,,,,,,,,,,,,,General: legend,typical value — confirm
+layer,X-TITLE,X,7,CONTINUOUS,0.35,,,,,,,,,,,,,,Sheet border and title block lines,typical value — confirm
+layer,X-TITLE-TEXT,X,7,CONTINUOUS,0.18,,,,,,,,,,,,,,Title block captions and attributes,typical value — confirm
+layer,X-SEAL,X,7,CONTINUOUS,0.25,,,,,,,,,,,,,,Empty seal box (professional seal is applied by the licensed professional only),typical value — confirm
+layer,X-DRAFT,X,1,CONTINUOUS,0.35,,,,,,,,,,,,,,DRAFT stamp (every sheet),owner rule (DRAFT on every output)
+textstyle,TXT_25,,,,,arial.ttf,250,,,,,,,,,,,,Small annotation 2.5 mm plotted (250 mm model at 1:100),ISO 3098 preferred height; font typical value — confirm
+textstyle,TXT_35,,,,,arial.ttf,350,,,,,,,,,,,,Normal text and marks 3.5 mm plotted,ISO 3098 preferred height; font typical value — confirm
+textstyle,TXT_50,,,,,arial.ttf,500,,,,,,,,,,,,Headings 5 mm plotted,ISO 3098 preferred height; font typical value — confirm
+textstyle,TXT_70,,,,,arial.ttf,700,,,,,,,,,,,,Sheet titles 7 mm plotted,ISO 3098 preferred height; font typical value — confirm
+dimstyle,DIM_MM_100,,,,,,,TXT_25,100,2.5,ARCHTICK,2.5,mm,0,,,,,Dimensions in mm for 1:100,typical value — confirm
+dimstyle,DIM_MM_50,,,,,,,TXT_25,50,2.5,ARCHTICK,2.5,mm,0,,,,,Dimensions in mm for 1:50,typical value — confirm
+dimstyle,DIM_MM_20,,,,,,,TXT_25,20,2.5,ARCHTICK,2.5,mm,0,,,,,Dimensions in mm for 1:20,typical value — confirm
+dimstyle,DIM_M_100,,,,,,,TXT_25,100,2.5,ARCHTICK,2.5,m,2,,,,,Dimensions in m for 1:100 (model drawn in mm),typical value — confirm
+dimstyle,DIM_M_50,,,,,,,TXT_25,50,2.5,ARCHTICK,2.5,m,2,,,,,Dimensions in m for 1:50 (model drawn in mm),typical value — confirm
+sheet,A1,,,,,,,,,,,,,,841,594,20,10,ISO 216 sheet; border margins typical,ISO 216 size; margins typical value — confirm
+sheet,A3,,,,,,,,,,,,,,420,297,20,10,ISO 216 sheet; border margins typical,ISO 216 size; margins typical value — confirm
